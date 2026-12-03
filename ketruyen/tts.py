@@ -78,3 +78,28 @@ def synth_line(text, out_wav, preset, backend="piper"):
     os.remove(raw)
     with wave.open(str(out_wav)) as wf:
         return wf.getnframes() / wf.getframerate()
+
+
+def edge_whole(lines, preset, out_mp3):
+    """Đọc nhiều câu liền một mạch bằng 1 lần gọi Edge. Trả về (file mp3, [(giây bắt đầu, độ dài, từ)])."""
+    import edge_tts
+    cfg = preset["edge"]
+    text = " ".join(normalize(t) for t in lines)
+    kw = dict(rate=cfg.get("rate", "+0%"), pitch=cfg.get("pitch", "+0Hz"), proxy=os.environ.get("HTTPS_PROXY") or None)
+    try:
+        comm = edge_tts.Communicate(text, cfg["voice"], boundary="WordBoundary", **kw)
+    except TypeError:
+        comm = edge_tts.Communicate(text, cfg["voice"], **kw)
+    words = []
+
+    async def run():
+        with open(out_mp3, "wb") as f:
+            async for ch in comm.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] == "WordBoundary":
+                    words.append((ch["offset"] / 1e7, ch["duration"] / 1e7, ch["text"]))
+    asyncio.run(run())
+    if not words:
+        raise RuntimeError("không nhận được mốc thời gian từ")
+    return out_mp3, words

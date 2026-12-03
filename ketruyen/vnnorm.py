@@ -48,6 +48,7 @@ def num2words(n: int) -> str:
 
 
 def normalize(text: str) -> str:
+    text = re.sub(r"(?<=[^\W\d_])(?=\d)|(?<=\d)(?=[^\W\d_])", " ", text)
     text = re.sub(r"(\d+)%", lambda m: num2words(int(m.group(1))) + " phần trăm", text)
     text = re.sub(r"(\d+)[.,](\d+)", lambda m: num2words(int(m.group(1))) + " phẩy " + num2words(int(m.group(2))), text)
     text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)

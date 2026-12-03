@@ -1,5 +1,6 @@
 """Dựng video từ 1 file truyện JSON: giọng đọc -> nhạc nền -> khung hình (Ken Burns + hạt + phụ đề) -> MP4."""
 import json
+import re
 import math
 import subprocess
 import wave
@@ -12,6 +13,7 @@ from . import art, music
 from .presets import CHANNEL, PRESETS
 from .phrases import split_phrases
 from .tts import SR, synth_line
+from .vnnorm import normalize
 
 FONT_SUB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_TITLE = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
@@ -41,6 +43,80 @@ def write_wav(p, x):
 
 
 def build_audio(story, preset, work, backend):
+    if backend == "edge":
+        try:
+            return build_audio_whole(story, preset, work)
+        except Exception as e:  # mất mạng / lỗi dịch vụ -> đọc từng câu
+            print("Đọc liền cả truyện bị lỗi, chuyển sang đọc từng câu:", e, flush=True)
+    return build_audio_lines(story, preset, work, backend)
+
+
+def _mix(voice, preset, work):
+    voice = voice / (np.abs(voice).max() + 1e-9) * 0.85
+    total = len(voice) / SR
+    bg = music.GENERATORS[preset["music"]](total + 0.1)[: len(voice)]
+    env = np.abs(voice)
+    k = int(0.3 * SR)
+    env = np.convolve(env, np.ones(k) / k, mode="same")
+    duck = 1 - 0.55 * np.clip(env / 0.05, 0, 1)
+    gain = 10 ** (preset["music_db"] / 20) * 2.2
+    mix = voice + bg * duck * gain
+    mix = mix / (np.abs(mix).max() + 1e-9) * 0.95
+    out = work / "mix.wav"
+    write_wav(out, mix)
+    return out, total
+
+
+def build_audio_whole(story, preset, work):
+    """Đọc CẢ truyện trong một lần gọi giọng đọc, để giọng chạy liền mạch như người kể chuyện.
+    Mốc thời gian từng câu lấy từ thông tin ranh giới từ (WordBoundary) của dịch vụ giọng đọc."""
+    from .tts import edge_whole
+    flat = [(si, text) for si, sc in enumerate(story["scenes"]) for text in sc["lines"]]
+    raw, words = edge_whole([t for _, t in flat], preset, work / "story_raw.mp3")
+    wav = work / "story.wav"
+    # tách đều: tính lại thời lượng sau hiệu ứng (hiệu ứng không đổi tốc độ)
+    filters = [preset["fx"]] if preset.get("fx") else []
+    filters.append("highpass=f=70")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", str(SR),
+                    "-af", ",".join(filters), str(wav)], check=True)
+    speech = read_wav(wav)
+    # gán từng từ vào từng câu theo thứ tự
+    tok_counts = [len(re.findall(r"\w+", normalize(t))) for _, t in flat]
+    starts, ends = [None] * len(flat), [None] * len(flat)
+    li, used = 0, 0
+    for off, dur, wtext in words:
+        n = max(1, len(re.findall(r"\w+", wtext)))
+        while li < len(flat) and used >= tok_counts[li]:
+            li, used = li + 1, 0
+        if li >= len(flat):
+            break
+        if starts[li] is None:
+            starts[li] = off
+        ends[li] = off + dur
+        used += n
+    dur_all = len(speech) / SR
+    if any(x is None for x in starts):  # không khớp -> chia theo số ký tự
+        tot = sum(len(t) for _, t in flat)
+        acc = 0.0
+        for i, (_, t) in enumerate(flat):
+            starts[i] = dur_all * acc / tot
+            acc += len(t)
+            ends[i] = dur_all * acc / tot
+    lines, scenes = [], []
+    for i, (si, t) in enumerate(flat):
+        lines.append({"text": t, "start": TITLE_SEC + starts[i], "end": TITLE_SEC + ends[i]})
+        if not scenes or scenes[-1]["si"] != si:
+            if scenes:
+                scenes[-1]["end"] = TITLE_SEC + starts[i]
+            scenes.append({"si": si, "motif": story["scenes"][si]["motif"],
+                           "start": TITLE_SEC + (starts[i] if scenes else -TITLE_SEC)})
+    voice = np.concatenate([np.zeros(int(TITLE_SEC * SR)), speech, np.zeros(int(END_SEC * SR))])
+    out, total = _mix(voice, preset, work)
+    scenes[-1]["end"] = total
+    return out, total, lines, scenes
+
+
+def build_audio_lines(story, preset, work, backend):
     """Đọc từng câu, ghép lại với khoảng lặng; trả về timeline câu & cảnh."""
     lines, scenes, chunks = [], [], []
     t = TITLE_SEC
@@ -64,21 +140,8 @@ def build_audio(story, preset, work, backend):
         scenes.append({"motif": sc["motif"], "start": s0, "end": t})
     chunks.append(np.zeros(int(END_SEC * SR)))
     voice = np.concatenate(chunks)
-    total = len(voice) / SR
+    out, total = _mix(voice, preset, work)
     scenes[-1]["end"] = total
-
-    # chuẩn hóa giọng, tạo nhạc nền và "duck" nhạc khi có giọng
-    voice = voice / (np.abs(voice).max() + 1e-9) * 0.85
-    bg = music.GENERATORS[preset["music"]](total + 0.1)[: len(voice)]
-    env = np.abs(voice)
-    k = int(0.3 * SR)
-    env = np.convolve(env, np.ones(k) / k, mode="same")
-    duck = 1 - 0.55 * np.clip(env / 0.05, 0, 1)
-    gain = 10 ** (preset["music_db"] / 20) * 2.2
-    mix = voice + bg * duck * gain
-    mix = mix / (np.abs(mix).max() + 1e-9) * 0.95
-    out = work / "mix.wav"
-    write_wav(out, mix)
     return out, total, lines, scenes
 
 
