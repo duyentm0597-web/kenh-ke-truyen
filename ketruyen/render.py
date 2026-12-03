@@ -104,6 +104,8 @@ def split_chunks(text, max_words):
     for i, p in enumerate(parts):
         p = p + ("," if i < len(parts) - 1 else "")
         ws = p.split()
+        if not ws or p == ",":
+            continue
         n = max(1, math.ceil(len(ws) / max_words))
         size = math.ceil(len(ws) / n)
         out += [" ".join(ws[j:j + size]) for j in range(0, len(ws), size)]
