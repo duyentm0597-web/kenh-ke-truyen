@@ -1,0 +1,46 @@
+{
+  "id": "jack-the-ripper",
+  "title": "Jack Đồ Tể",
+  "subtitle": "London, Anh, năm 1888",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Jack the Ripper",
+      "url": "https://en.wikipedia.org/wiki/Jack_the_Ripper"
+    },
+    {
+      "name": "Britannica: Jack the Ripper",
+      "url": "https://www.britannica.com/biography/Jack-the-Ripper"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Mùa thu năm 1888, khu phố nghèo Whitechapel ở London chìm trong sợ hãi.",
+        "Năm người phụ nữ lần lượt bị sát hại trong những con hẻm tối, chỉ trong vài tháng."
+      ]
+    },
+    {
+      "motif": "street_flooded",
+      "lines": [
+        "Cảnh sát nhận được hàng trăm lá thư tự xưng là hung thủ. Một lá ký tên Jack the Ripper, và cái tên ấy đi vào lịch sử.",
+        "Phần lớn các lá thư được cho là giả mạo, có thể do chính nhà báo viết ra."
+      ]
+    },
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Hơn hai nghìn người bị thẩm vấn, hàng trăm người bị nghi ngờ, từ thợ cắt tóc, bác sĩ, cho đến cả người trong hoàng tộc.",
+        "Nhưng không ai bị kết tội."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Hơn một trăm ba mươi năm trôi qua, danh tính thật của Jack Đồ Tể vẫn là một bí ẩn.",
+        "Bạn nghĩ hắn là ai? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

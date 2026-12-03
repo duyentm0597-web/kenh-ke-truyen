@@ -1,0 +1,47 @@
+{
+  "id": "lizzie-borden",
+  "title": "Vụ án Lizzie Borden",
+  "subtitle": "Massachusetts, Mỹ, năm 1892",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Lizzie Borden",
+      "url": "https://en.wikipedia.org/wiki/Lizzie_Borden"
+    },
+    {
+      "name": "Britannica: Lizzie Borden",
+      "url": "https://www.britannica.com/biography/Lizzie-Borden"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Sáng ngày bốn tháng Tám năm 1892, ở thị trấn Fall River, nước Mỹ, ông Andrew Borden và người vợ kế bị sát hại ngay trong nhà mình.",
+        "Người phát hiện ra là cô con gái ba mươi hai tuổi, Lizzie."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Lời khai của Lizzie liên tục thay đổi. Vài ngày sau, cô bị bắt gặp đốt một chiếc váy, nói rằng nó bị dính sơn.",
+        "Trước đó, cô còn bị nghi đã đi mua thuốc độc."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Phiên tòa thu hút cả nước Mỹ. Nhưng không có nhân chứng, không có dấu vết máu trên người cô.",
+        "Bồi thẩm đoàn tuyên Lizzie vô tội chỉ sau hơn một giờ bàn bạc."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Lizzie sống nốt phần đời còn lại ở chính thị trấn ấy, bị mọi người xa lánh. Vụ án chưa bao giờ có người khác bị buộc tội.",
+        "Bạn nghĩ cô có vô tội không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

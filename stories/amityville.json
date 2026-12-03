@@ -1,0 +1,45 @@
+{
+  "id": "amityville",
+  "title": "Ngôi nhà Amityville",
+  "subtitle": "New York, Mỹ, 1974 - 1976",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Ronald DeFeo Jr.",
+      "url": "https://en.wikipedia.org/wiki/Ronald_DeFeo_Jr."
+    },
+    {
+      "name": "Wikipedia: The Amityville Horror",
+      "url": "https://en.wikipedia.org/wiki/The_Amityville_Horror"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Đêm mười ba tháng Mười Một năm 1974, ở thị trấn Amityville, New York, sáu người trong gia đình DeFeo bị bắn chết khi đang ngủ.",
+        "Hung thủ là người con trai cả, Ronald DeFeo, hai mươi ba tuổi."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Hắn bị kết án sáu bản án chung thân. Điều lạ là hàng xóm nói không ai nghe thấy tiếng súng."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Một năm sau, gia đình Lutz mua lại căn nhà với giá rẻ. Chỉ hai mươi tám ngày sau, họ bỏ chạy.",
+        "Họ kể về những giọng nói lạ, chất nhầy chảy trên tường, và đôi mắt đỏ nhìn qua cửa sổ lúc nửa đêm."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Câu chuyện trở thành sách và phim kinh dị nổi tiếng. Nhưng nhiều người, kể cả luật sư của DeFeo, sau này nói phần lớn là bịa đặt.",
+        "Những gia đình sống ở đây sau đó đều nói không thấy gì bất thường. Bạn tin không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "enfield-poltergeist",
+  "title": "Con ma ở Enfield",
+  "subtitle": "London, Anh, 1977 - 1979",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Enfield poltergeist",
+      "url": "https://en.wikipedia.org/wiki/Enfield_poltergeist"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Năm 1977, trong một căn nhà nhỏ ở Enfield, ngoại ô London, một người mẹ đơn thân và bốn đứa con bắt đầu nghe thấy những tiếng gõ kỳ lạ trên tường.",
+        "Rồi đồ đạc tự di chuyển."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Cảnh sát đến kiểm tra. Một nữ cảnh sát kể rằng bà thấy một chiếc ghế trượt trên sàn mà không ai chạm vào.",
+        "Cô con gái mười một tuổi, Janet, bắt đầu nói bằng giọng khàn đục của một ông già."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Các nhà điều tra hiện tượng siêu nhiên đã ở lại căn nhà nhiều tháng, ghi âm hàng trăm giờ.",
+        "Nhưng cũng có người bắt gặp bọn trẻ tự bẻ thìa và giấu đồ. Nhiều năm sau, Janet thừa nhận đã giả một số chuyện, nhưng nói không phải tất cả."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Đến nay, vụ Enfield vẫn chia đôi dư luận: trò đùa của trẻ con, hay một hồn ma thật?",
+        "Bạn tin vào điều nào? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

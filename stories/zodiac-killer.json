@@ -1,0 +1,46 @@
+{
+  "id": "zodiac-killer",
+  "title": "Kẻ sát nhân Hoàng Đạo",
+  "subtitle": "California, Mỹ, 1968 - 1969",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Zodiac Killer",
+      "url": "https://en.wikipedia.org/wiki/Zodiac_Killer"
+    },
+    {
+      "name": "FBI: The Zodiac Killer cipher solved (2020)",
+      "url": "https://www.fbi.gov/contact-us/field-offices/sanfrancisco/news/press-releases/fbi-statement-on-the-zodiac-killer-cipher"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Cuối những năm 1960, một kẻ giết người hàng loạt gieo rắc nỗi sợ khắp vùng San Francisco, nước Mỹ.",
+        "Hắn tự gọi mình là Zodiac, nghĩa là Hoàng Đạo."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Sau mỗi vụ án, hắn gửi thư cho các tòa báo, khoe khoang tội ác và đe dọa sẽ giết thêm nếu thư không được đăng.",
+        "Kèm theo là những bức thư viết bằng mật mã."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Một bức được hai vợ chồng giáo viên giải ra chỉ sau vài ngày. Nhưng bức mật mã ba trăm bốn mươi ký tự thì làm khó cả thế giới suốt năm mươi mốt năm.",
+        "Mãi đến năm 2020, ba người nghiệp dư mới giải được nó. Bên trong không có tên hắn."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Cảnh sát xác nhận năm nạn nhân, nhưng Zodiac tự nhận đã giết ba mươi bảy người.",
+        "Hắn chưa bao giờ bị bắt. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

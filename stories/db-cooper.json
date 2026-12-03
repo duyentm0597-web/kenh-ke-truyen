@@ -1,0 +1,47 @@
+{
+  "id": "db-cooper",
+  "title": "Tên không tặc biến mất D. B. Cooper",
+  "subtitle": "Mỹ, năm 1971",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: D. B. Cooper",
+      "url": "https://en.wikipedia.org/wiki/D._B._Cooper"
+    },
+    {
+      "name": "FBI: D.B. Cooper Hijacking",
+      "url": "https://www.fbi.gov/history/famous-cases/db-cooper-hijacking"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "planes",
+      "lines": [
+        "Ngày hai mươi bốn tháng Mười Một năm 1971, một người đàn ông mặc vest, đeo kính râm, lên chuyến bay từ Portland đến Seattle.",
+        "Ông đưa cho tiếp viên một mẩu giấy: Tôi có bom trong cặp."
+      ]
+    },
+    {
+      "motif": "planes",
+      "lines": [
+        "Ông đòi hai trăm nghìn đô la và bốn chiếc dù. Khi máy bay hạ cánh ở Seattle, ông thả hành khách, nhận tiền, rồi yêu cầu bay tiếp.",
+        "Giữa đêm mưa bão, ở độ cao hơn ba nghìn mét, ông mở cửa sau và nhảy xuống."
+      ]
+    },
+    {
+      "motif": "carved_tree",
+      "lines": [
+        "FBI lùng sục khắp vùng rừng núi nhưng không tìm thấy gì.",
+        "Chín năm sau, một cậu bé đào được gần sáu nghìn đô la mục nát bên bờ sông, đúng số sê-ri của tiền chuộc."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Đây là vụ không tặc duy nhất chưa có lời giải trong lịch sử hàng không Mỹ.",
+        "Ông đã chết khi nhảy dù, hay đã trốn thoát? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}
