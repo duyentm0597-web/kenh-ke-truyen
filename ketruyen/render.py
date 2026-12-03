@@ -18,8 +18,8 @@ FONT_TITLE = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 FONT_BODY = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FORMATS = {"doc": (1080, 1920), "ngang": (1920, 1080)}
 FPS = 24
-TITLE_SEC = 3.2
-END_SEC = 5.5
+TITLE_SEC = 2.5
+END_SEC = 4.5
 XFADE = 0.8
 
 

@@ -50,6 +50,14 @@ jobs:
         run: |
           git config user.name "ketruyen-bot" && git config user.email "bot@users.noreply.github.com"
           git add stories/ && git commit -m "Thêm truyện mới" && git push || echo "Không có gì mới"
+      - name: Đăng video lên mục Releases (tải về dễ dàng)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="video-$(date +%Y%m%d)-${{ github.run_number }}"
+          mkdir -p dist
+          for d in output/*/; do id=$(basename "$d"); cp "$d"*.mp4 "$d"*.srt dist/ ; cp "$d"mo-ta-dang-bai.txt "dist/$id-mo-ta-dang-bai.txt"; done
+          gh release create "$tag" dist/* --title "Video $(date +%d/%m/%Y) #${{ github.run_number }}" --notes "Video tự động dựng bởi pipeline Bí Ẩn Có Thật."
       - uses: actions/upload-artifact@v4
         with:
           name: video
