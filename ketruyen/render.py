@@ -18,7 +18,7 @@ FONT_TITLE = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 FONT_BODY = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FORMATS = {"doc": (1080, 1920), "ngang": (1920, 1080)}
 FPS = 24
-TITLE_SEC = 2.5
+TITLE_SEC = 2.0
 END_SEC = 4.5
 XFADE = 0.8
 
@@ -48,7 +48,7 @@ def build_audio(story, preset, work, backend):
     for si, sc in enumerate(story["scenes"]):
         s0 = t
         for li, text in enumerate(sc["lines"]):
-            phrases = split_phrases(text)
+            phrases = [(text, 0.0)] if preset.get("whole_sentence", True) else split_phrases(text)
             for pi, (ph, ph_pause) in enumerate(phrases):
                 wav = work / f"s{si:02d}_l{li:02d}_p{pi:02d}.wav"
                 dur = synth_line(ph, wav, preset, backend)

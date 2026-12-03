@@ -25,7 +25,7 @@ async def main(paths):
         out.mkdir(parents=True, exist_ok=True)
         for si, sc in enumerate(story["scenes"]):
             for li, text in enumerate(sc["lines"]):
-                for pi, (ph, _) in enumerate(split_phrases(text)):
+                for pi, (ph, _) in enumerate([(text, 0)]):
                     f = out / f"s{si:02d}_l{li:02d}_p{pi:02d}.mp3"
                     if f.exists() and f.stat().st_size > 1000:
                         continue
