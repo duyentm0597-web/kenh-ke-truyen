@@ -8,7 +8,7 @@ import zlib
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 S = 2400
 
@@ -526,6 +526,95 @@ def m_fallen_forest(img, rng, pal):
     for x in (1150, 1250):  # vài thân cây trụi đứng ở tâm
         d.line([(x, 1000), (x, 650)], fill=pal["ink"], width=18)
     return img
+
+
+def m_lighthouse(img, rng, pal):
+    stars(img, rng, 120, 900)
+    d = ImageDraw.Draw(img)
+    # vách đá + hải đăng
+    d.polygon([(900, 1500), (1100, 1250), (1700, 1200), (2000, 1500), (2000, S), (900, S)], fill=pal["ink"])
+    d.polygon([(1380, 1220), (1420, 650), (1560, 650), (1600, 1220)], fill=lerp(pal["ink"], (200, 200, 210), 0.35))
+    d.rectangle([1395, 560, 1585, 660], fill=pal["ink"])
+    d.polygon([(1380, 560), (1490, 470), (1600, 560)], fill=pal["ink"])
+    d.rectangle([1440, 580, 1540, 640], fill=lerp(pal["sky_bottom"], (0, 0, 0), 0.3))  # đèn tắt
+    d.rectangle([1150, 1100, 1350, 1220], fill=pal["ink"])  # nhà người gác
+    d.polygon([(1130, 1100), (1250, 1020), (1370, 1100)], fill=pal["ink"])
+    sea = lerp(pal["ink"], pal["sky_bottom"], 0.4)
+    d.rectangle([0, 1500, 900, S], fill=sea)
+    d.rectangle([2000, 1500, S, S], fill=sea)
+    for k in range(30):  # sóng dữ
+        x, y = rng.uniform(0, S), rng.uniform(1480, S)
+        d.arc([x - 160, y - 40, x + 160, y + 60], 200, 340, fill=lerp(pal["accent"], (255, 255, 255), 0.4), width=6)
+    return img
+
+
+def m_carved_tree(img, rng, pal):
+    d = ImageDraw.Draw(img)
+    for x in [rng.uniform(0, S) for _ in range(12)]:
+        tree(d, x, 1900, rng.uniform(800, 1300), lerp(pal["ink"], pal["sky_bottom"], 0.35), rng)
+    img = img.filter(ImageFilter.GaussianBlur(5))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1850, S, S], fill=pal["ink"])
+    d.rectangle([850, 0, 1550, 2000], fill=(52, 38, 26))  # thân cây lớn
+    for k in range(40):
+        x = rng.uniform(870, 1530)
+        d.line([(x, 0), (x + rng.uniform(-20, 20), 2000)], fill=(40, 28, 18), width=6)
+    d.rounded_rectangle([960, 950, 1440, 1150], radius=20, fill=(160, 130, 90))  # vết đẽo
+    try:
+        f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", 120)
+        d.text((1200, 1050), "CRO", font=f, anchor="mm", fill=(60, 40, 25))
+    except OSError:
+        pass
+    return glow(img, (1200, 1050), 350, (255, 200, 120), 0.25)
+
+
+def m_volcano(img, rng, pal):
+    img = glow(img, (1200, 900), 700, (255, 110, 40), 0.7)
+    d = ImageDraw.Draw(img)
+    d.polygon([(200, 2000), (1000, 900), (1400, 900), (2200, 2000)], fill=pal["ink"])
+    for k in range(30):  # cột tro
+        x = 1200 + rng.uniform(-150, 150) * (1 + k / 10)
+        y = 850 - k * 30
+        r = 120 + k * 12
+        d.ellipse([x - r, y - r * 0.6, x + r, y + r * 0.6], fill=lerp((60, 50, 45), pal["sky_top"], k / 40))
+    d.line([(1150, 950), (1050, 1500), (1100, 1900)], fill=(255, 120, 30), width=18)  # dung nham
+    d.rectangle([0, 1980, S, S], fill=pal["ink"])
+    return img
+
+
+def m_snow_summer(img, rng, pal):
+    img = glow(img, (1200, 700), 400, (230, 230, 240), 0.3)
+    d = ImageDraw.Draw(img)
+    for x in range(-50, S, 260):  # ruộng ngô héo phủ tuyết
+        for k in range(4):
+            xx = x + k * 60
+            d.line([(xx, 2000), (xx + rng.uniform(-30, 30), 1600)], fill=pal["ink"], width=10)
+            d.line([(xx, 1750), (xx - 80, 1820)], fill=pal["ink"], width=6)
+    snow_ground(img, 1950, pal, rng)
+    d = ImageDraw.Draw(img)
+    d.rectangle([800, 1350, 1300, 1650], fill=pal["ink"])  # nông trại
+    d.polygon([(760, 1360), (1050, 1150), (1340, 1360)], fill=pal["ink"])
+    d.polygon([(760, 1360), (1050, 1150), (1340, 1360), (1300, 1380), (800, 1380)], outline=(220, 225, 235), width=18)
+    return img
+
+
+def m_lake_valley(img, rng, pal):
+    stars(img, rng, 200, 1000)
+    img = moon(img, pal, (700, 500), 100)
+    mountains(img, rng, pal, layers=2, top=1100, snow=False)
+    d = ImageDraw.Draw(img)
+    d.ellipse([500, 1450, 1900, 1800], fill=(90, 40, 30))  # hồ chuyển màu đỏ
+    fog = Image.new("RGB", img.size, (0, 0, 0))
+    fd = ImageDraw.Draw(fog)
+    for _ in range(30):  # khí CO2 tràn xuống thung lũng
+        x, y = rng.uniform(300, S), rng.uniform(1650, 2300)
+        fd.ellipse([x - 350, y - 70, x + 350, y + 70], fill=(80, 85, 90))
+    fog = fog.filter(ImageFilter.GaussianBlur(50))
+    d.rectangle([0, 1850, S, S], fill=pal["ink"])
+    for x in (1700, 1950, 2150):  # túp lều làng
+        d.polygon([(x - 90, 2000), (x, 1880), (x + 90, 2000)], fill=lerp(pal["ink"], pal["sky_bottom"], 0.3))
+    a = np.asarray(img).astype(np.float32) + np.asarray(fog).astype(np.float32) * 0.7
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
 MOTIFS = {k[2:]: v for k, v in globals().items() if k.startswith("m_")}

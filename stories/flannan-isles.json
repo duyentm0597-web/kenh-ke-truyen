@@ -1,0 +1,47 @@
+{
+  "id": "flannan-isles",
+  "title": "Ba người gác hải đăng mất tích",
+  "subtitle": "Scotland, năm 1900",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Flannan Isles Lighthouse",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    {
+      "name": "Northern Lighthouse Board: Flannan Isles",
+      "url": "https://www.nlb.org.uk/lighthouses/flannan-isles/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "lighthouse",
+      "lines": [
+        "Tháng Mười Hai năm 1900, trên một hòn đảo đá hoang vắng ngoài khơi Scotland, ngọn hải đăng Flannan bỗng tắt đèn.",
+        "Một con tàu đi ngang qua đã nhận ra điều đó."
+      ]
+    },
+    {
+      "motif": "lighthouse",
+      "lines": [
+        "Vì bão lớn, phải đến sau Giáng sinh, tàu tiếp tế mới cập đảo được.",
+        "Không ai ra đón. Cổng và cửa vẫn đóng."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Bên trong, đồng hồ đã chết. Giường không có người. Một bộ áo mưa vẫn treo trên móc.",
+        "Cả ba người gác, James Ducat, Thomas Marshall và Donald MacArthur, đã biến mất."
+      ]
+    },
+    {
+      "motif": "lighthouse",
+      "lines": [
+        "Cuộc điều tra cho rằng một con sóng khổng lồ đã cuốn họ ra biển, khi họ ra bến kiểm tra sau bão.",
+        "Nhưng vì sao người thứ ba lại đi ra ngoài mà không mặc áo mưa?",
+        "Bạn nghĩ chuyện gì đã xảy ra? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

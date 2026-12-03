@@ -1,0 +1,45 @@
+{
+  "id": "year-without-summer",
+  "title": "Năm không có mùa hè",
+  "subtitle": "Thế giới, năm 1816",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Year Without a Summer",
+      "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+    },
+    {
+      "name": "Wikipedia: 1815 eruption of Mount Tambora",
+      "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "volcano",
+      "lines": [
+        "Tháng Tư năm 1815, núi lửa Tambora ở Indonesia phun trào, vụ phun trào mạnh nhất trong lịch sử được ghi chép.",
+        "Tro bụi bay lên tận tầng cao của bầu trời, và lan ra khắp thế giới."
+      ]
+    },
+    {
+      "motif": "snow_summer",
+      "lines": [
+        "Một năm sau, năm 1816, mùa hè đã không đến.",
+        "Tháng Sáu, tuyết rơi ở miền đông bắc nước Mỹ. Mùa màng ở châu Âu mất trắng."
+      ]
+    },
+    {
+      "motif": "street_flooded",
+      "lines": [
+        "Nạn đói lan rộng. Giá lương thực tăng vọt, nhiều nơi xảy ra bạo loạn."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Cũng trong mùa hè u ám ấy, bị kẹt trong nhà vì mưa bão bên hồ Geneva, cô gái mười tám tuổi Mary Shelley bắt đầu viết Frankenstein.",
+        "Bạn có ngờ một ngọn núi lửa lại thay đổi cả thế giới như vậy? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

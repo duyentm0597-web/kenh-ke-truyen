@@ -1,0 +1,46 @@
+{
+  "id": "lake-nyos",
+  "title": "Hồ nước giết người Nyos",
+  "subtitle": "Cameroon, năm 1986",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Lake Nyos disaster",
+      "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+    },
+    {
+      "name": "Britannica: Lake Nyos",
+      "url": "https://www.britannica.com/place/Lake-Nyos"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "lake_valley",
+      "lines": [
+        "Đêm hai mươi mốt tháng Tám năm 1986, ở Cameroon, châu Phi, hồ Nyos bỗng phát ra một tiếng ầm lớn.",
+        "Không có lửa, không có khói... nhưng cái chết đang tràn xuống thung lũng."
+      ]
+    },
+    {
+      "motif": "lake_valley",
+      "lines": [
+        "Từ đáy hồ, một đám mây khí CO2 khổng lồ bốc lên. Khí này nặng hơn không khí, nên nó chảy xuống các ngôi làng phía dưới.",
+        "Người dân đang ngủ, và họ không bao giờ thức dậy."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Một nghìn bảy trăm bốn mươi sáu người, cùng khoảng ba nghìn năm trăm gia súc, chết trong vòng hai mươi lăm cây số.",
+        "Sáng hôm sau, nước hồ chuyển sang màu đỏ."
+      ]
+    },
+    {
+      "motif": "lake_valley",
+      "lines": [
+        "Ngày nay, người ta đặt những ống dẫn để xả khí từ đáy hồ, tránh thảm họa lặp lại.",
+        "Bạn có biết còn những hồ nước nguy hiểm như vậy không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

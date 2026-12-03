@@ -1,0 +1,47 @@
+{
+  "id": "halifax-explosion",
+  "title": "Vụ nổ Halifax",
+  "subtitle": "Canada, năm 1917",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Halifax Explosion",
+      "url": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+    },
+    {
+      "name": "Britannica: Halifax Explosion",
+      "url": "https://www.britannica.com/event/Halifax-explosion"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "ship",
+      "lines": [
+        "Sáng ngày sáu tháng Mười Hai năm 1917, tàu chở hàng Mont-Blanc của Pháp tiến vào cảng Halifax, Canada.",
+        "Trong khoang tàu là gần ba nghìn tấn thuốc nổ."
+      ]
+    },
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Ở đoạn eo hẹp nhất, nó va chạm với tàu Imo của Na Uy, và bốc cháy.",
+        "Hàng trăm người dân kéo ra bờ cảng để xem đám cháy... mà không biết trên tàu chở gì."
+      ]
+    },
+    {
+      "motif": "sky_flash",
+      "lines": [
+        "Hai mươi phút sau, con tàu phát nổ. Đó là vụ nổ nhân tạo lớn nhất thế giới, trước khi có bom nguyên tử.",
+        "Cả một khu phố bị san phẳng. Khoảng hai nghìn người thiệt mạng, hơn chín nghìn người bị thương."
+      ]
+    },
+    {
+      "motif": "street_flooded",
+      "lines": [
+        "Một nhân viên điện báo tên Vince Coleman đã ở lại, đánh điện báo cho đoàn tàu đang tới phải dừng lại.",
+        "Ông hy sinh, nhưng đã cứu được hàng trăm người.",
+        "Bạn có biết câu chuyện này không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

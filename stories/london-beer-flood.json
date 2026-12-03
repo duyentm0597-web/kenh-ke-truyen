@@ -1,0 +1,46 @@
+{
+  "id": "london-beer-flood",
+  "title": "Trận lụt bia ở London",
+  "subtitle": "London, Anh, năm 1814",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: London Beer Flood",
+      "url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
+    },
+    {
+      "name": "HISTORY.com: The London Beer Flood",
+      "url": "https://www.history.com/news/the-london-beer-flood-of-1814"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "tank",
+      "lines": [
+        "Năm 1814, giữa trung tâm London, một nhà máy bia có những thùng gỗ cao gần bảy mét.",
+        "Chiều ngày mười bảy tháng Mười, một vòng sắt bọc thùng bị tuột ra."
+      ]
+    },
+    {
+      "motif": "wave",
+      "lines": [
+        "Thùng bia vỡ toác, kéo theo cả những thùng bên cạnh.",
+        "Hơn một triệu lít bia tràn ra, phá sập tường nhà máy, cuốn vào khu phố nghèo xung quanh."
+      ]
+    },
+    {
+      "motif": "street_flooded",
+      "lines": [
+        "Nhiều gia đình sống dưới tầng hầm không kịp chạy thoát.",
+        "Tám người đã thiệt mạng, phần lớn là phụ nữ và trẻ em."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Tòa án kết luận đây là thiên tai, không ai phải chịu trách nhiệm.",
+        "Bạn có tin chuyện này là thật không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

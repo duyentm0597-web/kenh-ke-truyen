@@ -1,0 +1,47 @@
+{
+  "id": "roanoke",
+  "title": "Thuộc địa biến mất Roanoke",
+  "subtitle": "Bắc Mỹ, năm 1590",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Roanoke Colony",
+      "url": "https://en.wikipedia.org/wiki/Roanoke_Colony"
+    },
+    {
+      "name": "Britannica: Lost Colony",
+      "url": "https://www.britannica.com/place/Lost-Colony"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "ship",
+      "lines": [
+        "Năm 1587, khoảng một trăm mười lăm người Anh đến đảo Roanoke, ở bờ biển nước Mỹ ngày nay, để lập nghiệp.",
+        "Thủ lĩnh của họ, John White, quay về Anh lấy thêm lương thực."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Vì chiến tranh, ba năm sau ông mới trở lại được, đúng vào ngày sinh nhật lần thứ ba của cháu gái ông.",
+        "Nhưng cả khu định cư... trống không."
+      ]
+    },
+    {
+      "motif": "carved_tree",
+      "lines": [
+        "Không có xác người, không có dấu hiệu đánh nhau. Nhà cửa đã được tháo dỡ.",
+        "Chỉ có một chữ khắc trên cột gỗ: Croatoan, và ba chữ cái C, R, O trên một thân cây."
+      ]
+    },
+    {
+      "motif": "lighthouse",
+      "lines": [
+        "Croatoan là tên một hòn đảo gần đó. Nhưng một cơn bão đã khiến John White không thể tới nơi.",
+        "Ông không bao giờ gặp lại gia đình mình.",
+        "Bạn nghĩ họ đã đi đâu? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}
