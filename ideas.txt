@@ -1,0 +1,17 @@
+# Danh sách chủ đề (thể loại | tên bài Wikipedia tiếng Anh). Mỗi lần chạy tự động lấy 1 dòng chưa làm.
+mystery | Dancing plague of 1518
+horror | Hinterkaifeck murders
+history | Tunguska event
+mystery | Mary Celeste
+horror | SS Ourang Medan
+history | Halifax Explosion
+mystery | Roanoke Colony
+horror | Villisca axe murders
+history | Year Without a Summer
+mystery | Flannan Isles Lighthouse
+history | London Beer Flood
+horror | Kentucky meat shower
+mystery | Taos Hum
+history | Radium Girls
+mystery | Voynich manuscript
+history | Lake Nyos disaster

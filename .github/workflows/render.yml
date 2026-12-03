@@ -1,0 +1,60 @@
+name: Tạo video kể chuyện
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "File truyện (vd. stories/dyatlov-pass.json). Để trống = tự viết truyện mới từ ideas.txt"
+        required: false
+      voice:
+        description: "Giọng đọc: edge (tự nhiên hơn) hoặc piper (offline)"
+        default: edge
+  schedule:
+    - cron: "0 1 * * *"   # 8 giờ sáng giờ Việt Nam mỗi ngày
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cài đặt
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -r requirements.txt
+      - name: Viết kịch bản mới (nếu không chỉ định truyện)
+        id: write
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.story }}" ]; then
+            echo "story=${{ github.event.inputs.story }}" >> $GITHUB_OUTPUT
+          elif [ -n "$ANTHROPIC_API_KEY" ]; then
+            f=$(python -m ketruyen.write_script --next | tail -1)
+            echo "story=${f#$PWD/}" >> $GITHUB_OUTPUT
+          else
+            echo "Chưa có ANTHROPIC_API_KEY -> dựng lại tất cả truyện có sẵn"
+            echo "story=--all" >> $GITHUB_OUTPUT
+          fi
+      - name: Dựng video
+        run: |
+          python run.py ${{ steps.write.outputs.story }} --voice "${{ github.event.inputs.voice || 'edge' }}" \
+            || python run.py ${{ steps.write.outputs.story }} --voice piper
+      - name: Lưu truyện mới vào repo
+        run: |
+          git config user.name "ketruyen-bot" && git config user.email "bot@users.noreply.github.com"
+          git add stories/ && git commit -m "Thêm truyện mới" && git push || echo "Không có gì mới"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            output/**/*.mp4
+            output/**/*.srt
+            output/**/*.txt
+          retention-days: 14

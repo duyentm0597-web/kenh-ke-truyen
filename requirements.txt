@@ -1,0 +1,6 @@
+numpy
+pillow
+piper-tts
+edge-tts
+anthropic
+newspaper4k

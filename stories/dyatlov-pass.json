@@ -1,0 +1,50 @@
+{
+  "id": "dyatlov-pass",
+  "title": "Bí ẩn đèo Dyatlov",
+  "subtitle": "Dãy Ural, Liên Xô, năm 1959",
+  "genre": "horror",
+  "hook": "Chín người leo núi xé toạc lều của chính mình... rồi chạy chân trần vào đêm âm ba mươi độ.",
+  "sources": [
+    {"name": "Wikipedia: Dyatlov Pass incident", "url": "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident"},
+    {"name": "National Geographic (2021): Has science solved history's greatest adventure mystery?", "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov"},
+    {"name": "Gaume & Puzrin (2021), Communications Earth & Environment, EPFL Infoscience", "url": "https://infoscience.epfl.ch/entities/publication/cc46c95a-9cd5-4748-ac51-5e4094128089"}
+  ],
+  "scenes": [
+    {"motif": "mountain_night", "lines": [
+      "Chín người leo núi tự rạch toạc lều của chính mình... rồi chạy chân trần vào đêm tuyết âm ba mươi độ.",
+      "Hơn sáu mươi năm qua, không ai giải thích được trọn vẹn chuyện gì đã xảy ra trên ngọn núi ấy."
+    ]},
+    {"motif": "hikers", "lines": [
+      "Tháng Giêng năm 1959, một nhóm sinh viên và cựu sinh viên Học viện Bách khoa Ural lên đường vượt dãy núi phía bắc Ural.",
+      "Trưởng nhóm là Igor Dyatlov, hai mươi ba tuổi. Ban đầu nhóm có mười người, nhưng một người bị ốm và phải quay về giữa đường.",
+      "Người đó là Yuri Yudin. Anh không biết rằng, lời chào tạm biệt hôm ấy là lần cuối cùng anh gặp các bạn mình."
+    ]},
+    {"motif": "tent", "lines": [
+      "Đêm mùng một tháng Hai, chín người dựng lều trên sườn một ngọn núi mà người Mansi bản địa gọi là Kholat Syakhl, nghĩa là Núi Chết.",
+      "Họ không bao giờ trở về."
+    ]},
+    {"motif": "tent_cut", "lines": [
+      "Gần một tháng sau, đội tìm kiếm tìm thấy chiếc lều phủ đầy tuyết. Nó bị rạch từ bên trong.",
+      "Giày, áo khoác, đồ ăn vẫn còn nguyên. Từ chiếc lều, những dấu chân đi tất, có người chân trần, kéo dài xuống phía khu rừng."
+    ]},
+    {"motif": "cedar_fire", "lines": [
+      "Cách đó khoảng một cây số rưỡi, dưới một gốc tuyết tùng, có tàn của một đống lửa nhỏ, và hai thi thể chỉ mặc đồ lót.",
+      "Ba người khác nằm rải rác trên đường quay lại lều, như thể họ đã cố gắng trở về trong cơn bão tuyết."
+    ]},
+    {"motif": "ravine", "lines": [
+      "Phải đến tháng Năm, khi tuyết tan, bốn người cuối cùng mới được tìm thấy dưới một khe núi, vùi sâu dưới lớp tuyết dày.",
+      "Họ mang những chấn thương rất nặng ở ngực và hộp sọ, nhưng bên ngoài gần như không có vết thương nào.",
+      "Hồ sơ năm đó chỉ ghi một dòng: nguyên nhân tử vong là một sức mạnh tự nhiên không thể cưỡng lại."
+    ]},
+    {"motif": "snow_slab", "lines": [
+      "Người ta đã đưa ra đủ loại giả thuyết: thử vũ khí bí mật, người tuyết, thậm chí cả vật thể lạ.",
+      "Năm 2021, hai nhà khoa học ở Thụy Sĩ công bố một mô hình máy tính: một mảng tuyết nhỏ có thể đã trượt xuống lều, do chính vết đào vào sườn núi và gió mạnh suốt đêm.",
+      "Có thể vì hoảng sợ một trận tuyết lở lớn hơn, cả nhóm đã vội vã thoát ra ngoài."
+    ]},
+    {"motif": "mountain_night", "lines": [
+      "Nhưng vì sao họ đi xa đến thế, và vì sao không ai quay lại lấy giày? Những câu hỏi ấy vẫn còn bỏ ngỏ.",
+      "Ngày nay, con đèo nơi họ nằm lại mang tên người trưởng nhóm: đèo Dyatlov.",
+      "Bạn tin vào giả thuyết nào? Hãy bình luận bên dưới, và theo dõi kênh Bí Ẩn Có Thật để nghe thêm những câu chuyện rùng rợn có thật."
+    ]}
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "molasses-flood",
+  "title": "Cơn sóng mật mía nuốt chửng Boston",
+  "subtitle": "Boston, Mỹ, năm 1919",
+  "genre": "history",
+  "hook": "Một con sóng cao bằng ngôi nhà hai tầng... nhưng không phải là nước.",
+  "sources": [
+    {"name": "Wikipedia: Great Molasses Flood", "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"},
+    {"name": "Britannica: Great Molasses Flood", "url": "https://www.britannica.com/topic/Great-Molasses-Flood"},
+    {"name": "HISTORY.com: The Great Molasses Flood of 1919", "url": "https://www.history.com/news/the-great-molasses-flood-of-1919"},
+    {"name": "Boston.com: The 21 victims of the Great Molasses Flood", "url": "https://www.boston.com/news/history/2019/01/13/victims-great-boston-molasses-flood-1919/"}
+  ],
+  "scenes": [
+    {"motif": "harbor_city", "lines": [
+      "Một con sóng cao bằng ngôi nhà hai tầng... nhưng không phải là nước.",
+      "Đây là câu chuyện có thật về ngày mật mía nhấn chìm cả một khu phố ở Boston, nước Mỹ."
+    ]},
+    {"motif": "tank", "lines": [
+      "Năm 1919, bên bến cảng khu North End có một chiếc bồn thép khổng lồ.",
+      "Nó cao gần mười lăm mét, chứa khoảng tám triệu bảy trăm nghìn lít mật mía, nguyên liệu để nấu ra cồn công nghiệp.",
+      "Người dân sống quanh đó kể rằng chiếc bồn thường xuyên rỉ mật, và kêu răng rắc như thép đang rên.",
+      "Công ty chủ quản không sửa. Họ chỉ sơn chiếc bồn sang màu nâu, để những vết rỉ không còn lộ ra nữa."
+    ]},
+    {"motif": "sun_winter", "lines": [
+      "Ngày mười lăm tháng Giêng, thời tiết bất ngờ ấm lên sau nhiều ngày giá lạnh.",
+      "Khoảng mười hai giờ rưỡi trưa, người ta nghe thấy những tiếng nổ liên tiếp như súng máy. Đó là tiếng đinh tán bật ra khỏi thành bồn."
+    ]},
+    {"motif": "wave", "lines": [
+      "Chiếc bồn vỡ toác. Một bức tường mật đen đặc, có chỗ cao tới bảy mét rưỡi, đổ ập xuống đường phố.",
+      "Theo các ước tính, con sóng lao đi với tốc độ khoảng năm mươi sáu cây số một giờ.",
+      "Nó quật đổ nhà cửa, cuốn phăng xe ngựa, và bẻ cong cả trụ thép của tuyến tàu điện trên cao."
+    ]},
+    {"motif": "street_flooded", "lines": [
+      "Điều đáng sợ nhất là khi trời lạnh dần về chiều, mật mía đặc quánh lại như keo.",
+      "Người và ngựa mắc kẹt bên trong, càng giãy giụa càng lún sâu.",
+      "Hai mươi mốt người đã thiệt mạng, trong đó có cả trẻ em. Khoảng một trăm năm mươi người khác bị thương."
+    ]},
+    {"motif": "courthouse", "lines": [
+      "Công ty chủ bồn đổ lỗi cho kẻ phá hoại. Nhưng sau nhiều năm xét xử, tòa án kết luận chiếc bồn được xây quá mỏng và chưa từng được kiểm tra đúng cách.",
+      "Vụ việc buộc bang Massachusetts phải yêu cầu các công trình như vậy có kỹ sư thẩm định và ký duyệt."
+    ]},
+    {"motif": "harbor_city", "lines": [
+      "Người Boston kể rằng vào những ngày hè nóng nực, mùi ngọt của mật mía vẫn còn phảng phất ở khu phố này suốt nhiều chục năm sau.",
+      "Bạn đã từng nghe về thảm họa này chưa? Hãy để lại bình luận, và theo dõi kênh Bí Ẩn Có Thật để nghe thêm những câu chuyện có thật của thế giới."
+    ]}
+  ]
+}
