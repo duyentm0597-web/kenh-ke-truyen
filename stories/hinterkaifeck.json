@@ -1,0 +1,48 @@
+{
+  "id": "hinterkaifeck",
+  "title": "Án mạng ở trang trại Hinterkaifeck",
+  "subtitle": "Bavaria, Đức, năm 1922",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Hinterkaifeck murders",
+      "url": "https://en.wikipedia.org/wiki/Hinterkaifeck_murders"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Năm 1922, ở vùng nông thôn nước Đức, ông chủ trang trại Hinterkaifeck thấy một hàng dấu chân trên tuyết.",
+        "Chúng đi từ rừng vào nhà... nhưng không có dấu chân nào đi ra."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Ông nghe tiếng bước chân trên gác mái, thấy một tờ báo lạ, và chùm chìa khóa nhà bỗng biến mất.",
+        "Người giúp việc cũ đã bỏ đi từ trước đó, vì cho rằng ngôi nhà có ma."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Đêm cuối tháng Ba, cả sáu người trong nhà bị sát hại, kể cả hai đứa trẻ và cô giúp việc mới đến đúng ngày hôm đó."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Điều rợn người nhất: suốt mấy ngày sau, ống khói vẫn bốc khói, gia súc vẫn được cho ăn.",
+        "Có vẻ như kẻ sát nhân... vẫn ở lại trong ngôi nhà."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Hơn một trăm năm trôi qua, vụ án vẫn chưa có lời giải.",
+        "Bạn nghĩ hung thủ là ai? Hãy theo dõi Bí Ẩn Có Thật, để nghe thêm những câu chuyện có thật mỗi ngày."
+      ]
+    }
+  ]
+}

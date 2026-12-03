@@ -1,0 +1,47 @@
+{
+  "id": "tunguska",
+  "title": "Vụ nổ bí ẩn Tunguska",
+  "subtitle": "Siberia, Nga, năm 1908",
+  "genre": "history",
+  "palette": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Tunguska event",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    {
+      "name": "NASA: The Tunguska Impact, 100 Years Later",
+      "url": "https://science.nasa.gov/science-research/planetary-science/the-tunguska-impact-100-years-later/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "sky_flash",
+      "lines": [
+        "Sáng ngày ba mươi tháng Sáu năm 1908, một quả cầu lửa sáng chói lao ngang bầu trời Siberia.",
+        "Rồi một tiếng nổ long trời."
+      ]
+    },
+    {
+      "motif": "fallen_forest",
+      "lines": [
+        "Khoảng tám mươi triệu cây rừng đổ rạp, trên diện tích hơn hai nghìn kilômét vuông.",
+        "Người ở cách đó sáu mươi cây số còn bị hất ngã, cảm thấy hơi nóng như lửa đốt."
+      ]
+    },
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Nhiều đêm sau đó, bầu trời châu Âu sáng lạ thường. Theo một số ghi chép, người ta có thể đọc báo lúc nửa đêm."
+      ]
+    },
+    {
+      "motif": "fallen_forest",
+      "lines": [
+        "Gần hai mươi năm sau, đoàn khảo sát đầu tiên mới tới nơi. Họ không tìm thấy hố va chạm nào.",
+        "Các nhà khoa học cho rằng một thiên thạch đã nổ tung trên không, cách mặt đất vài cây số.",
+        "Nếu nó rơi xuống một thành phố thì sao? Hãy theo dõi Bí Ẩn Có Thật, để nghe thêm những câu chuyện có thật mỗi ngày."
+      ]
+    }
+  ]
+}

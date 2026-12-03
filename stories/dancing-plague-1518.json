@@ -1,0 +1,57 @@
+{
+  "id": "dancing-plague-1518",
+  "title": "Dịch nhảy múa năm 1518",
+  "subtitle": "Strasbourg, năm 1518",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Dancing plague of 1518",
+      "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+    },
+    {
+      "name": "Britannica: Dancing plague of 1518",
+      "url": "https://www.britannica.com/event/dancing-plague-of-1518"
+    },
+    {
+      "name": "HISTORY.com: What was the dancing plague of 1518?",
+      "url": "https://www.history.com/news/what-was-the-dancing-plague-of-1518"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "lone_dancer",
+      "lines": [
+        "Tháng Bảy năm 1518, ở thành phố Strasbourg, một người phụ nữ bước ra đường... và bắt đầu nhảy.",
+        "Bà nhảy không ngừng, suốt nhiều ngày liền."
+      ]
+    },
+    {
+      "motif": "dancers",
+      "lines": [
+        "Chỉ sau một tuần, hơn ba mươi người khác nhảy theo.",
+        "Theo một số ghi chép, đến cuối tháng, con số lên tới khoảng bốn trăm người."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Các quan chức cho rằng đây là bệnh do máu nóng, và cách chữa là... cho họ nhảy tiếp.",
+        "Họ dựng sân khấu, thuê cả nhạc công. Mọi thứ càng tệ hơn."
+      ]
+    },
+    {
+      "motif": "dancers",
+      "lines": [
+        "Một số ghi chép nói có người kiệt sức mà chết, dù con số vẫn còn tranh cãi.",
+        "Cuối cùng, những người nhảy được đưa tới một đền thờ trên núi để cầu nguyện."
+      ]
+    },
+    {
+      "motif": "lone_dancer",
+      "lines": [
+        "Ngày nay, nhiều nhà sử học cho rằng đây là một dạng cuồng loạn tập thể, sau nhiều năm đói kém và bệnh tật.",
+        "Còn bạn, bạn nghĩ vì sao họ không thể ngừng nhảy? Hãy theo dõi Bí Ẩn Có Thật, để nghe thêm những câu chuyện có thật mỗi ngày."
+      ]
+    }
+  ]
+}

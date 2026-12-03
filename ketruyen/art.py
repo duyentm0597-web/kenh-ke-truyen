@@ -361,6 +361,173 @@ def m_snow_slab(img, rng, pal):
     return img
 
 
+def dancer(d, x, y, h, col, phase):
+    """Người nhảy múa: tay giơ cao, chân co."""
+    hr = h * 0.1
+    d.ellipse([x - hr, y - h, x + hr, y - h + 2 * hr], fill=col)
+    d.line([(x, y - h + 2 * hr), (x, y - h * 0.45)], fill=col, width=int(h * 0.13))
+    a = 0.35 if phase % 2 else -0.35
+    d.line([(x, y - h * 0.75), (x - h * 0.3, y - h * (1.0 + a * 0.3))], fill=col, width=int(h * 0.07))
+    d.line([(x, y - h * 0.75), (x + h * 0.3, y - h * (1.0 - a * 0.3))], fill=col, width=int(h * 0.07))
+    d.line([(x, y - h * 0.45), (x - h * 0.2, y - h * 0.15), (x - h * 0.1, y)], fill=col, width=int(h * 0.08))
+    d.line([(x, y - h * 0.45), (x + h * 0.25, y - h * 0.25 + a * h * 0.1)], fill=col, width=int(h * 0.08))
+    d.polygon([(x - h * 0.12, y - h * 0.5), (x + h * 0.12, y - h * 0.5), (x + h * 0.2, y - h * 0.25), (x - h * 0.2, y - h * 0.25)], fill=col)
+
+
+def old_town(img, rng, pal, y_ground):
+    d = ImageDraw.Draw(img)
+    col = lerp(pal["ink"], pal["sky_bottom"], 0.3)
+    x = -40
+    while x < S:
+        w = rng.uniform(220, 360)
+        h = rng.uniform(350, 650)
+        d.rectangle([x, y_ground - h, x + w, y_ground], fill=col)
+        d.polygon([(x - 20, y_ground - h), (x + w / 2, y_ground - h - w * 0.7), (x + w + 20, y_ground - h)], fill=col)
+        for k in range(int(h // 160)):
+            wx = x + w * rng.uniform(0.25, 0.6)
+            wy = y_ground - h + 60 + k * 150
+            if rng.random() < 0.6:
+                d.rectangle([wx, wy, wx + 40, wy + 60], fill=lerp(pal["accent"], (255, 220, 150), 0.4))
+        x += w + rng.uniform(5, 30)
+    # tháp nhà thờ
+    d.rectangle([1650, y_ground - 1250, 1800, y_ground], fill=col)
+    d.polygon([(1630, y_ground - 1250), (1725, y_ground - 1600), (1820, y_ground - 1250)], fill=col)
+    return img
+
+
+def m_dancers(img, rng, pal):
+    img = glow(img, (1200, 900), 700, (255, 200, 120), 0.35)
+    old_town(img, rng, pal, 1750)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1750, S, S], fill=pal["ink"])
+    for i in range(14):
+        x = 150 + i * 160 + rng.uniform(-40, 40)
+        y = 1850 + rng.uniform(0, 300)
+        dancer(d, x, y, rng.uniform(260, 380), pal["ink"] if y > 1900 else lerp(pal["ink"], (0, 0, 0), 0.3), i)
+    return glow(img, (1200, 2000), 400, (255, 170, 90), 0.15)
+
+
+def m_lone_dancer(img, rng, pal):
+    img = glow(img, (1200, 1300), 500, (255, 200, 130), 0.5)
+    old_town(img, rng, pal, 1700)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1700, S, S], fill=pal["ink"])
+    dancer(d, 1200, 2050, 650, (0, 0, 0), 1)
+    for x in (500, 800, 1600, 1900):  # người đứng xem
+        figure(d, x, 1950, 380, lerp(pal["ink"], pal["sky_bottom"], 0.2), pack=False)
+    return img
+
+
+def m_farmhouse(img, rng, pal):
+    stars(img, rng, 150)
+    img = moon(img, pal, (1800, 500), 110)
+    d = ImageDraw.Draw(img)
+    for x in [rng.uniform(0, 700) for _ in range(9)]:  # rừng phía sau
+        tree(d, x, 1500, rng.uniform(500, 800), lerp(pal["ink"], pal["sky_bottom"], 0.3), rng)
+    snow_ground(img, 1450, pal, rng)
+    d = ImageDraw.Draw(img)
+    col = pal["ink"]
+    d.rectangle([1000, 1050, 2100, 1650], fill=col)
+    d.polygon([(950, 1060), (1550, 650), (2150, 1060)], fill=col)
+    d.rectangle([1250, 1250, 1330, 1340], fill=(200, 150, 70))  # 1 ô cửa sáng mờ
+    d.rectangle([1600, 700, 1660, 900], fill=col)  # ống khói
+    for k in range(5):
+        d.ellipse([1600 + k * 25, 600 - k * 70, 1700 + k * 30, 680 - k * 60], fill=lerp(pal["sky_bottom"], (180, 180, 190), 0.25))
+    x, y = 300, 1520
+    for i in range(22):  # dấu chân từ rừng đi tới nhà, không có chiều về
+        x += 38 + rng.uniform(-6, 6)
+        y += 14
+        off = 14 if i % 2 else -14
+        d.ellipse([x - 12, y + off - 20, x + 12, y + off + 20], fill=lerp(pal["ink"], (90, 100, 120), 0.4))
+    return glow(img, (1290, 1295), 120, (255, 170, 80), 0.35)
+
+
+def m_attic(img, rng, pal):
+    d = ImageDraw.Draw(img)
+    col = pal["ink"]
+    d.polygon([(0, 0), (1200, 0), (0, 1300)], fill=col)
+    d.polygon([(S, 0), (1200, 0), (S, 1300)], fill=col)
+    for k in range(8):  # xà gỗ
+        y = 200 + k * 260
+        d.line([(0, 1300 - y * 1.0 + 200), (S, 1300 - y + 200)], fill=lerp(col, pal["sky_bottom"], 0.15), width=10)
+    d.rectangle([0, 1900, S, S], fill=col)
+    for i in range(0, 6):
+        d.line([(i * 450, 1900), (i * 450 + 200, S)], fill=lerp(col, pal["sky_bottom"], 0.2), width=6)
+    img = glow(img, (1200, 700), 200, (220, 230, 255), 0.6)  # ánh sáng lọt qua mái
+    d = ImageDraw.Draw(img)
+    figure(d, 1700, 1900, 600, (0, 0, 0), pack=False)  # bóng người đứng trong tối
+    return img
+
+
+def m_ship(img, rng, pal):
+    img = glow(img, (1200, 800), 700, lerp(pal["accent"], (255, 255, 255), 0.3), 0.3)
+    d = ImageDraw.Draw(img)
+    sea = lerp(pal["ink"], pal["sky_bottom"], 0.35)
+    d.rectangle([0, 1650, S, S], fill=sea)
+    col = pal["ink"]
+    d.polygon([(600, 1550), (1900, 1550), (1750, 1750), (750, 1750)], fill=col)  # thân tàu
+    for x, h in ((950, 1000), (1450, 1100)):  # 2 cột buồm
+        d.line([(x, 1550), (x, 1550 - h)], fill=col, width=18)
+        for k in range(3):
+            y = 1550 - h + 120 + k * 260
+            torn = rng.random() < 0.6
+            d.polygon([(x - 260, y), (x + 260, y), (x + 230, y + 200), (x - 230 + (120 if torn else 0), y + 200)], fill=lerp(col, pal["sky_bottom"], 0.25))
+    d.line([(600, 1560), (300, 1300)], fill=col, width=12)  # mũi tàu
+    for y in range(1680, S, 45):
+        d.line([(rng.uniform(0, S), y), (rng.uniform(0, S), y)], fill=lerp(pal["accent"], sea, 0.6), width=3)
+    fog = Image.new("RGB", img.size, (0, 0, 0))
+    fd = ImageDraw.Draw(fog)
+    for _ in range(25):
+        x, y = rng.uniform(0, S), rng.uniform(1300, 1900)
+        fd.ellipse([x - 400, y - 80, x + 400, y + 80], fill=(70, 75, 90))
+    fog = fog.filter(ImageFilter.GaussianBlur(60))
+    a = np.asarray(img).astype(np.float32) + np.asarray(fog).astype(np.float32) * 0.6
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+
+def m_cabin(img, rng, pal):
+    d = ImageDraw.Draw(img)
+    col = pal["ink"]
+    d.rectangle([0, 1600, S, S], fill=lerp(col, (60, 40, 25), 0.5))  # sàn gỗ
+    d.rectangle([500, 1300, 1900, 1380], fill=(50, 32, 20))  # mặt bàn
+    d.rectangle([560, 1380, 620, 1900], fill=(40, 25, 15))
+    d.rectangle([1780, 1380, 1840, 1900], fill=(40, 25, 15))
+    d.rectangle([800, 1240, 1150, 1300], fill=(200, 185, 150))  # cuốn nhật ký
+    d.line([(975, 1240), (975, 1300)], fill=(120, 100, 80), width=4)
+    d.rectangle([1400, 1150, 1460, 1300], fill=(70, 50, 30))  # nến
+    img = glow(img, (1430, 1120), 260, (255, 180, 90), 0.8)
+    d = ImageDraw.Draw(img)
+    d.ellipse([1415, 1090, 1445, 1150], fill=(255, 220, 150))
+    d.ellipse([1200, 600, 1500, 900], outline=lerp(pal["accent"], col, 0.4), width=20)  # ô cửa tròn
+    return img
+
+
+def m_sky_flash(img, rng, pal):
+    img = glow(img, (1500, 700), 900, (255, 210, 150), 0.9)
+    img = glow(img, (1500, 700), 250, (255, 255, 230), 1.0)
+    d = ImageDraw.Draw(img)
+    d.line([(2400, 100), (1500, 700)], fill=(255, 250, 230), width=30)  # vệt thiên thạch
+    for x in [rng.uniform(0, S) for _ in range(40)]:
+        tree(d, x, 2100, rng.uniform(300, 600), pal["ink"], rng)
+    d.rectangle([0, 2050, S, S], fill=pal["ink"])
+    return img
+
+
+def m_fallen_forest(img, rng, pal):
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1100, S, S], fill=lerp(pal["ink"], pal["sky_bottom"], 0.3))
+    cx, cy = 1200, 1000
+    for _ in range(260):  # cây đổ rạp tỏa ra từ tâm vụ nổ
+        a = rng.uniform(0.05, math.pi - 0.05)
+        r = rng.uniform(250, 1700)
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a) * 0.8
+        L = rng.uniform(80, 200)
+        d.line([(x, y), (x + L * math.cos(a), y + L * math.sin(a) * 0.8)], fill=pal["ink"], width=int(rng.uniform(6, 14)))
+    for x in (1150, 1250):  # vài thân cây trụi đứng ở tâm
+        d.line([(x, 1000), (x, 650)], fill=pal["ink"], width=18)
+    return img
+
+
 MOTIFS = {k[2:]: v for k, v in globals().items() if k.startswith("m_")}
 
 

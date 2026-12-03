@@ -1,12 +1,26 @@
 """Giọng đọc, màu sắc và nhạc nền cho từng thể loại truyện."""
 
+CHANNEL = {
+    "name": "Bí Ẩn Có Thật",
+    "tiktok": "@biancothat.official",
+    "cta": "Theo dõi kênh để nghe chuyện bí ẩn có thật mỗi ngày",
+    "links": {
+        "TikTok": "https://www.tiktok.com/@biancothat.official",
+        "YouTube": "https://www.youtube.com/@BiAnCoThat.Official",
+        "Facebook": "https://www.facebook.com/profile.php?id=61597139579114",
+    },
+}
+
+# Một giọng duy nhất cho cả kênh: nam, trầm ấm, đọc chậm rõ ràng
+VOICE_EDGE = {"voice": "vi-VN-NamMinhNeural", "rate": "-8%", "pitch": "-6Hz"}
+
 PRESETS = {
     "history": {
         "label": "Lịch sử / tư liệu",
         # piper (offline): giọng nữ VAIS-1000, đọc vừa phải, ấm
         "piper": {"model": "vi_VN-vais1000-medium", "length_scale": 1.3, "pitch_semitones": -1.0},
         # edge-tts (online, giọng nam NamMinh - giọng mặc định của kênh): trầm, kiểu phim tài liệu
-        "edge": {"voice": "vi-VN-NamMinhNeural", "rate": "-10%", "pitch": "-5Hz"},
+        "edge": VOICE_EDGE,
         "fx": "aecho=0.8:0.6:40:0.1,bass=g=3:f=150",
         "pause_scale": 1.0,
         "pause_after_line": 0.6,
@@ -19,7 +33,7 @@ PRESETS = {
     "horror": {
         "label": "Rùng rợn có thật",
         "piper": {"model": "vi_VN-vais1000-medium", "length_scale": 1.5, "pitch_semitones": -3.0},
-        "edge": {"voice": "vi-VN-NamMinhNeural", "rate": "-15%", "pitch": "-8Hz"},
+        "edge": VOICE_EDGE,
         "fx": "aecho=0.8:0.7:90|160:0.2|0.12,bass=g=4:f=140,lowpass=f=8000",
         "pause_scale": 1.25,
         "pause_after_line": 0.8,
@@ -32,7 +46,7 @@ PRESETS = {
     "mystery": {
         "label": "Bí ẩn",
         "piper": {"model": "vi_VN-vais1000-medium", "length_scale": 1.4, "pitch_semitones": -2.0},
-        "edge": {"voice": "vi-VN-NamMinhNeural", "rate": "-12%", "pitch": "-6Hz"},
+        "edge": VOICE_EDGE,
         "fx": "aecho=0.8:0.6:70:0.15,bass=g=3:f=150",
         "pause_scale": 1.15,
         "pause_after_line": 0.7,

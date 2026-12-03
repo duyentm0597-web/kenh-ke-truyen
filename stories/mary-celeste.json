@@ -1,0 +1,48 @@
+{
+  "id": "mary-celeste",
+  "title": "Con tàu ma Mary Celeste",
+  "subtitle": "Đại Tây Dương, năm 1872",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Mary Celeste",
+      "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+    },
+    {
+      "name": "Britannica: Mary Celeste",
+      "url": "https://www.britannica.com/topic/Mary-Celeste"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "ship",
+      "lines": [
+        "Tháng Mười Hai năm 1872, giữa Đại Tây Dương, thủy thủ tàu Dei Gratia thấy một con tàu trôi dạt.",
+        "Họ gọi mãi, nhưng không ai trả lời."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Trên tàu Mary Celeste không còn một ai. Mười người đã biến mất, gồm thuyền trưởng, vợ, con gái hai tuổi và bảy thủy thủ.",
+        "Thức ăn và nước uống đủ cho sáu tháng. Đồ đạc cá nhân vẫn còn nguyên."
+      ]
+    },
+    {
+      "motif": "ship",
+      "lines": [
+        "Chỉ có chiếc xuồng cứu sinh là đã biến mất.",
+        "Dòng nhật ký cuối cùng được ghi chín ngày trước, gần quần đảo Azores, không có gì bất thường."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Có giả thuyết cho rằng thuyền trưởng sợ thùng cồn trong khoang phát nổ, nên cho mọi người xuống xuồng, rồi con tàu trôi đi mất.",
+        "Nhưng sự thật thì không ai biết.",
+        "Bạn nghĩ chuyện gì đã xảy ra? Hãy theo dõi Bí Ẩn Có Thật, để nghe thêm những câu chuyện có thật mỗi ngày."
+      ]
+    }
+  ]
+}

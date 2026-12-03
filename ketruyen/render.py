@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 from . import art, music
-from .presets import PRESETS
+from .presets import CHANNEL, PRESETS
 from .phrases import split_phrases
 from .tts import SR, synth_line
 
@@ -19,7 +19,7 @@ FONT_BODY = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FORMATS = {"doc": (1080, 1920), "ngang": (1920, 1080)}
 FPS = 24
 TITLE_SEC = 3.2
-END_SEC = 5.0
+END_SEC = 5.5
 XFADE = 0.8
 
 
@@ -170,6 +170,10 @@ def render_format(story, preset, fmt, audio, total, lines, scenes, out_path, ass
     f_title = ImageFont.truetype(FONT_TITLE, int((92 if vertical else 84) * unit))
     f_small = ImageFont.truetype(FONT_BODY, int(38 * unit))
     f_src = ImageFont.truetype(FONT_BODY, int(30 * unit))
+    f_tiny = ImageFont.truetype(FONT_BODY, int(22 * unit))
+    f_btn = ImageFont.truetype(FONT_SUB, int(52 * unit))
+    logo_path = Path(assets_dir or "assets") / "logo.png"
+    logo = Image.open(logo_path).convert("RGBA") if logo_path.exists() else None
 
     # vẽ sẵn ảnh cảnh (mỗi motif 1 lần), thu nhỏ vừa đủ để lia máy mượt
     cache = {}
@@ -250,28 +254,47 @@ def render_format(story, preset, fmt, audio, total, lines, scenes, out_path, ass
             d.text((w / 2, yb + 50 * unit), story.get("subtitle", ""), font=f_small, anchor="mm", fill=pal["accent"] + (int(255 * a),))
             d.text((w / 2, yb + 105 * unit), "BÍ ẨN CÓ THẬT", font=f_src, anchor="mm", fill=(220, 220, 220, int(200 * a)))
 
-        # màn nguồn tham khảo
-        if t > total - END_SEC + 0.3:
-            a = min(1, (t - (total - END_SEC + 0.3)) / 0.8)
-            d.rectangle([0, 0, w, h], fill=(0, 0, 0, int(170 * a)))
-            y = h * (0.3 if vertical else 0.25)
-            d.text((w / 2, y), "Nguồn tham khảo", font=f_small, anchor="mm", fill=pal["accent"] + (int(255 * a),))
-            y += 70 * unit
-            for s in story.get("sources", []):
-                for r in wrap(d, "• " + s["name"], f_src, w * 0.82):
-                    d.text((w / 2, y), r, font=f_src, anchor="mm", fill=(230, 230, 230, int(255 * a)))
-                    y += f_src.size * 1.35
-                y += 10 * unit
-            y += 30 * unit
-            for r in wrap(d, "Nội dung được biên soạn lại bằng tiếng Việt. Hình minh họa và giọng đọc do AI tạo.", f_src, w * 0.82):
-                d.text((w / 2, y), r, font=f_src, anchor="mm", fill=(180, 180, 180, int(255 * a)))
-                y += f_src.size * 1.35
+        # màn kết: logo kênh + nút Follow TikTok
+        if t > total - END_SEC:
+            te = t - (total - END_SEC)
+            a = min(1, te / 0.6)
+            d.rectangle([0, 0, w, h], fill=(0, 0, 0, int(190 * a)))
+            if logo is not None:
+                pop = min(1, te / 0.5)
+                pop = 1 + 0.15 * math.sin(pop * math.pi) if te < 0.5 else 1
+                L = int(min(w, h) * (0.42 if vertical else 0.38) * pop * min(1, 0.6 + te))
+                lg = logo.resize((L, L), Image.LANCZOS)
+                cy_logo = int(h * (0.36 if vertical else 0.33))
+                frame.paste(lg, (w // 2 - L // 2, cy_logo - L // 2), lg)
+                d = ImageDraw.Draw(frame, "RGBA")
+                ybase = cy_logo + L // 2
+            else:
+                ybase = int(h * 0.4)
+            if te > 0.6:
+                b = min(1, (te - 0.6) / 0.4)
+                d.text((w / 2, ybase + 60 * unit), CHANNEL["tiktok"], font=f_small, anchor="mm", fill=(255, 255, 255, int(255 * b)))
+                # nút Follow nhịp đập
+                pulse = 1 + 0.06 * math.sin(te * 6)
+                bw, bh = 420 * unit * pulse, 110 * unit * pulse
+                by = ybase + 190 * unit
+                d.rounded_rectangle([w / 2 - bw / 2, by - bh / 2, w / 2 + bw / 2, by + bh / 2], radius=bh / 2, fill=(254, 44, 85, int(255 * b)))
+                d.text((w / 2, by), "+ FOLLOW", font=f_btn, anchor="mm", fill=(255, 255, 255, int(255 * b)))
+                # vòng "chạm" vào nút
+                rp = (te * 1.2) % 1
+                rr = (40 + 90 * rp) * unit
+                d.ellipse([w / 2 + bw * 0.32 - rr, by + bh * 0.2 - rr, w / 2 + bw * 0.32 + rr, by + bh * 0.2 + rr],
+                          outline=(255, 255, 255, int(220 * (1 - rp) * b)), width=int(5 * unit))
+                for i, r in enumerate(wrap(d, CHANNEL["cta"], f_src, w * 0.8)):
+                    d.text((w / 2, by + bh / 2 + 70 * unit + i * f_src.size * 1.35), r, font=f_src, anchor="mm", fill=(230, 230, 230, int(255 * b)))
+                src = "Nguồn: " + "; ".join(x["name"].split(":")[0] for x in story.get("sources", []))
+                for i, r in enumerate(wrap(d, src, f_tiny, w * 0.86)):
+                    d.text((w / 2, h - (90 if vertical else 60) * unit + i * f_tiny.size * 1.3), r, font=f_tiny, anchor="mm", fill=(170, 170, 170, int(255 * b)))
 
         # phụ đề
         while ci < len(cues) - 1 and t >= cues[ci][1]:
             ci += 1
         cs, ce, ctext = cues[ci]
-        if cs <= t < ce + 0.15:
+        if cs <= t < ce + 0.15 and t < total - END_SEC:
             rows = wrap(d, ctext, f_sub, w * (0.84 if vertical else 0.8))
             lh = f_sub.size * 1.25
             base = h * (0.78 if vertical else 0.86)
@@ -314,12 +337,15 @@ def write_caption(story, path):
         f.write(" ".join(story["scenes"][0]["lines"]) + "\n\n")
         f.write(f"Nguồn tham khảo:\n{src}\n\n")
         f.write("Nội dung được biên soạn lại bằng tiếng Việt từ các nguồn trên. Hình minh họa và giọng đọc do AI tạo.\n\n")
+        f.write("Theo dõi Bí Ẩn Có Thật:\n" + "\n".join(f"- {k}: {v}" for k, v in CHANNEL["links"].items()) + "\n\n")
         f.write(tags + "\n")
 
 
 def render_story(story_path, out_dir, backend="piper", formats=("doc", "ngang"), assets_dir=None):
     story = json.loads(Path(story_path).read_text(encoding="utf-8"))
-    preset = PRESETS[story.get("genre", "history")]
+    preset = dict(PRESETS[story.get("genre", "history")])
+    if story.get("palette"):
+        preset["palette"] = PRESETS[story["palette"]]["palette"]
     out_dir = Path(out_dir) / story["id"]
     work = out_dir / "_work"
     work.mkdir(parents=True, exist_ok=True)
