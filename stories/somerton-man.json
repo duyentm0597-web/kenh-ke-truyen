@@ -1,0 +1,47 @@
+{
+  "id": "somerton-man",
+  "title": "Người đàn ông bí ẩn ở Somerton",
+  "subtitle": "Adelaide, Úc, năm 1948",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Tamám Shud case",
+      "url": "https://en.wikipedia.org/wiki/Tam%C3%A1m_Shud_case"
+    },
+    {
+      "name": "University of Adelaide (2022): Somerton Man identified",
+      "url": "https://www.adelaide.edu.au/newsroom/news/list/2022/07/26/somerton-man-identified"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "lighthouse",
+      "lines": [
+        "Sáng ngày một tháng Mười Hai năm 1948, trên bãi biển Somerton ở nước Úc, người ta phát hiện một người đàn ông ăn mặc chỉnh tề đã chết.",
+        "Không giấy tờ, không ví tiền. Nhãn mác trên quần áo đều bị cắt mất."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Trong một túi bí mật trên quần ông là mẩu giấy nhỏ in hai chữ tiếng Ba Tư: Tamám Shud, nghĩa là đã kết thúc.",
+        "Mẩu giấy được xé ra từ một tập thơ cổ."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Cảnh sát tìm được đúng cuốn sách ấy. Ở bìa sau có những dòng chữ cái giống mật mã, và số điện thoại của một nữ y tá.",
+        "Mật mã đó đến nay vẫn chưa ai giải được."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Hơn bảy mươi năm sau, năm 2022, các nhà nghiên cứu dùng ADN và công bố tên ông: Carl Webb, một kỹ sư điện ở Melbourne.",
+        "Nhưng vì sao ông chết, và mật mã kia nghĩa là gì, vẫn là bí ẩn. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

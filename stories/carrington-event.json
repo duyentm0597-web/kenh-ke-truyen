@@ -1,0 +1,47 @@
+{
+  "id": "carrington-event",
+  "title": "Cơn bão Mặt Trời năm 1859",
+  "subtitle": "Toàn thế giới, năm 1859",
+  "genre": "history",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Carrington Event",
+      "url": "https://en.wikipedia.org/wiki/Carrington_Event"
+    },
+    {
+      "name": "NASA: A Super Solar Flare",
+      "url": "https://science.nasa.gov/science-research/heliophysics/a-super-solar-flare/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "sky_flash",
+      "lines": [
+        "Ngày một tháng Chín năm 1859, nhà thiên văn người Anh Richard Carrington thấy một chớp sáng trắng chói lóe lên trên bề mặt Mặt Trời.",
+        "Chưa đầy hai ngày sau, Trái Đất hứng chịu cơn bão từ mạnh nhất từng được ghi nhận."
+      ]
+    },
+    {
+      "motif": "aurora",
+      "lines": [
+        "Cực quang xuất hiện ở cả những nơi gần xích đạo như vùng biển Caribe.",
+        "Ở Mỹ, ánh sáng mạnh đến mức những người thợ mỏ thức dậy nấu bữa sáng, vì tưởng trời đã sáng."
+      ]
+    },
+    {
+      "motif": "aurora",
+      "lines": [
+        "Hệ thống điện báo trên khắp thế giới bị tê liệt. Có nơi tóe lửa, nhân viên bị điện giật.",
+        "Kỳ lạ hơn, vài đường dây vẫn gửi được tin nhắn dù đã rút pin."
+      ]
+    },
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Các nhà khoa học cảnh báo, nếu một cơn bão như vậy xảy ra hôm nay, mạng điện và vệ tinh có thể bị ảnh hưởng nghiêm trọng.",
+        "Bạn có lo không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "pompeii",
+  "title": "Ngày tận thế của Pompeii",
+  "subtitle": "Đế chế La Mã, năm 79",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Eruption of Mount Vesuvius in 79 AD",
+      "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    },
+    {
+      "name": "Britannica: Pompeii",
+      "url": "https://www.britannica.com/place/Pompeii"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Năm 79 sau Công nguyên, Pompeii là một thành phố La Mã giàu có, nằm dưới chân núi Vesuvius.",
+        "Người dân không biết ngọn núi ấy là một núi lửa."
+      ]
+    },
+    {
+      "motif": "volcano",
+      "lines": [
+        "Một ngày nọ, Vesuvius nổ tung. Cột tro bụi bốc cao hàng chục cây số, che kín mặt trời.",
+        "Đá bọt và tro rơi như mưa suốt nhiều giờ, làm sập mái nhà."
+      ]
+    },
+    {
+      "motif": "sky_flash",
+      "lines": [
+        "Sáng hôm sau, những luồng khí nóng hàng trăm độ lao xuống từ sườn núi.",
+        "Những ai còn ở lại không kịp chạy thoát. Cả thành phố bị chôn vùi dưới lớp tro dày nhiều mét."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Gần hai nghìn năm sau, các nhà khảo cổ đổ thạch cao vào những khoảng trống trong tro, nơi thi thể đã phân hủy.",
+        "Họ thấy lại tư thế cuối cùng của các nạn nhân, như bị đóng băng trong thời gian. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

@@ -693,6 +693,60 @@ def m_radium_room(img, rng, pal):
     return glow(img, (1200, 1380), 600, (80, 255, 120), 0.3)
 
 
+def m_aurora(img, rng, pal):
+    stars(img, rng, 250, 1400)
+    band = Image.new("RGB", img.size, (0, 0, 0))
+    bd = ImageDraw.Draw(band)
+    for k in range(5):
+        col = [(60, 255, 140), (255, 60, 90), (90, 200, 255)][k % 3]
+        pts = [(x, 500 + k * 120 + 180 * math.sin(x / 400 + k)) for x in range(-50, S + 100, 40)]
+        bd.line(pts, fill=col, width=90)
+    band = band.filter(ImageFilter.GaussianBlur(70))
+    a = np.asarray(img).astype(np.float32) + np.asarray(band).astype(np.float32) * 0.7
+    img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    d = ImageDraw.Draw(img)
+    for x in range(100, S, 500):  # cột điện báo
+        d.line([(x, 1900), (x, 1450)], fill=pal["ink"], width=16)
+        d.line([(x - 60, 1480), (x + 60, 1480)], fill=pal["ink"], width=10)
+    d.line([(0, 1490), (S, 1490)], fill=pal["ink"], width=4)
+    mountains(img, rng, pal, layers=1, top=1750, snow=False)
+    return img
+
+
+def m_emu_field(img, rng, pal):
+    img = glow(img, (1800, 700), 500, (255, 220, 150), 0.5)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1500, S, S], fill=lerp(pal["accent"], pal["ink"], 0.5))
+    for k in range(120):  # lúa mì
+        x = rng.uniform(0, S)
+        d.line([(x, 2400), (x + rng.uniform(-20, 20), 1550 + rng.uniform(0, 300))], fill=lerp(pal["accent"], (255, 230, 150), 0.3), width=5)
+    for k in range(14):  # đà điểu emu
+        x, y = rng.uniform(100, 2300), rng.uniform(1600, 2200)
+        h = rng.uniform(250, 380) * (y / 2000)
+        d.ellipse([x - h * 0.35, y - h * 0.55, x + h * 0.35, y - h * 0.2], fill=pal["ink"])
+        d.line([(x + h * 0.2, y - h * 0.45), (x + h * 0.3, y - h)], fill=pal["ink"], width=int(h * 0.06))
+        d.ellipse([x + h * 0.24, y - h * 1.06, x + h * 0.38, y - h * 0.95], fill=pal["ink"])
+        d.line([(x - h * 0.05, y - h * 0.22), (x - h * 0.1, y)], fill=pal["ink"], width=int(h * 0.04))
+        d.line([(x + h * 0.05, y - h * 0.22), (x + h * 0.12, y)], fill=pal["ink"], width=int(h * 0.04))
+    return img
+
+
+def m_tower(img, rng, pal):
+    img = moon(img, pal, (1800, 500), 110)
+    d = ImageDraw.Draw(img)
+    col = pal["ink"]
+    d.rectangle([700, 800, 1700, 2000], fill=col)
+    for x in range(700, 1700, 100):  # lỗ châu mai
+        d.rectangle([x, 740, x + 60, 800], fill=col)
+    for cx in (700, 1700):
+        d.rectangle([cx - 130, 600, cx + 130, 2000], fill=col)
+        for x in range(cx - 130, cx + 130, 70):
+            d.rectangle([x, 550, x + 40, 600], fill=col)
+    d.rectangle([1150, 1100, 1250, 1250], fill=(200, 150, 70))
+    d.rectangle([0, 2000, S, S], fill=col)
+    return glow(img, (1200, 1175), 120, (255, 170, 80), 0.4)
+
+
 MOTIFS = {k[2:]: v for k, v in globals().items() if k.startswith("m_")}
 
 

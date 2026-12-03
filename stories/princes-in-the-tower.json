@@ -1,0 +1,47 @@
+{
+  "id": "princes-in-the-tower",
+  "title": "Hai hoàng tử mất tích trong tháp London",
+  "subtitle": "Anh, năm 1483",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Princes in the Tower",
+      "url": "https://en.wikipedia.org/wiki/Princes_in_the_Tower"
+    },
+    {
+      "name": "Historic Royal Palaces: The Princes in the Tower",
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-princes-in-the-tower/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "tower",
+      "lines": [
+        "Năm 1483, vua Edward Đệ Tứ của nước Anh qua đời. Con trai ông, cậu bé mười hai tuổi, sẽ lên ngôi vua.",
+        "Người chú của cậu, Richard, được giao nhiệm vụ bảo vệ hai anh em."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Hai cậu bé được đưa vào Tháp London, nói là để chuẩn bị cho lễ đăng quang.",
+        "Nhưng lễ đăng quang không bao giờ diễn ra. Người chú tự lên ngôi, trở thành vua Richard Đệ Tam."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Sau mùa hè năm ấy, không ai còn nhìn thấy hai hoàng tử nữa.",
+        "Gần hai trăm năm sau, thợ xây trong tháp đào được một chiếc hộp gỗ, bên trong là xương của hai đứa trẻ."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Đến nay, bộ xương chưa bao giờ được xét nghiệm ADN, và không ai chứng minh được ai đã ra tay.",
+        "Bạn nghĩ ai là thủ phạm? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "sodder-children",
+  "title": "Năm đứa trẻ biến mất trong đám cháy",
+  "subtitle": "West Virginia, Mỹ, năm 1945",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Sodder children disappearance",
+      "url": "https://en.wikipedia.org/wiki/Sodder_children_disappearance"
+    },
+    {
+      "name": "Smithsonian Magazine: The Children Who Went Up in Smoke",
+      "url": "https://www.smithsonianmag.com/history/the-children-who-went-up-in-smoke-89991798/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Đêm Giáng sinh năm 1945, ngôi nhà của gia đình Sodder ở West Virginia bốc cháy lúc một giờ sáng.",
+        "Vợ chồng ông Sodder và bốn người con chạy thoát. Năm đứa trẻ khác ngủ trên lầu không bao giờ được tìm thấy."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Theo lời gia đình kể, cái thang dựa ở tường nhà bỗng biến mất, dây điện thoại bị cắt, và chiếc xe tải không nổ máy được.",
+        "Lính cứu hỏa đến nơi khi đã quá muộn."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Điều kỳ lạ nhất: trong đống tro tàn, người ta không tìm thấy hài cốt của đứa trẻ nào.",
+        "Gia đình tin rằng các con mình đã bị bắt cóc trước khi ngọn lửa bùng lên."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Họ dựng một tấm biển lớn bên đường, in ảnh năm đứa trẻ và treo thưởng. Tấm biển đứng đó suốt hơn bốn mươi năm.",
+        "Đến nay, vụ việc vẫn chưa có lời giải. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

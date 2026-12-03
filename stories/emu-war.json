@@ -1,0 +1,46 @@
+{
+  "id": "emu-war",
+  "title": "Cuộc chiến với đà điểu emu",
+  "subtitle": "Úc, năm 1932",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Emu War",
+      "url": "https://en.wikipedia.org/wiki/Emu_War"
+    },
+    {
+      "name": "National Museum of Australia: Emu War",
+      "url": "https://www.nma.gov.au/defining-moments/resources/emu-war"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "emu_field",
+      "lines": [
+        "Năm 1932, ở miền tây nước Úc, khoảng hai mươi nghìn con đà điểu emu tràn vào phá nát những cánh đồng lúa mì.",
+        "Nông dân cầu cứu chính phủ."
+      ]
+    },
+    {
+      "motif": "emu_field",
+      "lines": [
+        "Chính phủ cử binh lính, mang theo hai khẩu súng máy và mười nghìn viên đạn, ra trận.",
+        "Nghe thì có vẻ dễ dàng... nhưng đà điểu chạy rất nhanh, và tản ra khắp nơi mỗi khi bị bắn."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Súng máy bị kẹt. Đà điểu thoát được hết lần này đến lần khác.",
+        "Sau hơn một tháng, quân đội báo cáo đã bắn hơn chín nghìn viên đạn, nhưng chỉ hạ được chưa tới một nghìn con."
+      ]
+    },
+    {
+      "motif": "emu_field",
+      "lines": [
+        "Báo chí khắp thế giới chế giễu cuộc chiến. Nhiều người nói vui rằng, đà điểu đã thắng.",
+        "Bạn có tin chuyện này là thật không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}
