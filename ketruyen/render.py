@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 from . import art, music
 from .presets import PRESETS
+from .phrases import split_phrases
 from .tts import SR, synth_line
 
 FONT_SUB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -47,14 +48,19 @@ def build_audio(story, preset, work, backend):
     for si, sc in enumerate(story["scenes"]):
         s0 = t
         for li, text in enumerate(sc["lines"]):
-            wav = work / f"s{si:02d}_l{li:02d}.wav"
-            dur = synth_line(text, wav, preset, backend)
-            chunks.append(read_wav(wav))
-            lines.append({"text": text, "start": t, "end": t + dur})
-            t += dur
-            pause = preset["pause_after_line"] if li < len(sc["lines"]) - 1 else preset["pause_after_scene"]
-            chunks.append(np.zeros(int(pause * SR)))
-            t += pause
+            phrases = split_phrases(text)
+            for pi, (ph, ph_pause) in enumerate(phrases):
+                wav = work / f"s{si:02d}_l{li:02d}_p{pi:02d}.wav"
+                dur = synth_line(ph, wav, preset, backend)
+                chunks.append(read_wav(wav))
+                lines.append({"text": ph, "start": t, "end": t + dur})
+                t += dur
+                pause = ph_pause * preset.get("pause_scale", 1.0)
+                if pi == len(phrases) - 1:
+                    last_line = li == len(sc["lines"]) - 1
+                    pause = max(pause, preset["pause_after_scene"] if last_line else preset["pause_after_line"])
+                chunks.append(np.zeros(int(pause * SR)))
+                t += pause
         scenes.append({"motif": sc["motif"], "start": s0, "end": t})
     chunks.append(np.zeros(int(END_SEC * SR)))
     voice = np.concatenate(chunks)

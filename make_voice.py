@@ -14,6 +14,7 @@ import edge_tts
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ketruyen.presets import PRESETS  # noqa: E402
 from ketruyen.vnnorm import normalize  # noqa: E402
+from ketruyen.phrases import split_phrases  # noqa: E402
 
 
 async def main(paths):
@@ -24,11 +25,12 @@ async def main(paths):
         out.mkdir(parents=True, exist_ok=True)
         for si, sc in enumerate(story["scenes"]):
             for li, text in enumerate(sc["lines"]):
-                f = out / f"s{si:02d}_l{li:02d}.mp3"
-                if f.exists() and f.stat().st_size > 1000:
-                    continue
-                await edge_tts.Communicate(normalize(text), cfg["voice"], rate=cfg["rate"], pitch=cfg["pitch"]).save(str(f))
-                print("ok", f)
+                for pi, (ph, _) in enumerate(split_phrases(text)):
+                    f = out / f"s{si:02d}_l{li:02d}_p{pi:02d}.mp3"
+                    if f.exists() and f.stat().st_size > 1000:
+                        continue
+                    await edge_tts.Communicate(normalize(ph), cfg["voice"], rate=cfg["rate"], pitch=cfg["pitch"]).save(str(f))
+                    print("ok", f)
     print("XONG")
 
 
