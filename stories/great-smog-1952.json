@@ -1,0 +1,46 @@
+{
+  "id": "great-smog-1952",
+  "title": "Đám sương mù giết người ở London",
+  "subtitle": "London, Anh, năm 1952",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Great Smog of London",
+      "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+    },
+    {
+      "name": "UK Met Office: The Great Smog of 1952",
+      "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/case-studies/great-smog"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Tháng Mười Hai năm 1952, một màn sương mù màu vàng đen phủ kín thủ đô London suốt năm ngày.",
+        "Người ta không nhìn thấy bàn chân của chính mình."
+      ]
+    },
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Trời lạnh, gió lặng. Khói than từ hàng triệu ống khói và nhà máy bị giữ lại sát mặt đất.",
+        "Xe buýt phải có người cầm đuốc đi phía trước dẫn đường. Rạp chiếu phim phải đóng cửa, vì khán giả không nhìn thấy màn hình."
+      ]
+    },
+    {
+      "motif": "street_flooded",
+      "lines": [
+        "Bệnh viện quá tải. Người dân khó thở, ho ra máu.",
+        "Ban đầu, chính phủ thống kê khoảng bốn nghìn người chết. Các nghiên cứu sau này cho rằng con số thật có thể lên đến hơn mười nghìn."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Bốn năm sau, nước Anh ban hành Luật Không khí sạch, một trong những đạo luật môi trường đầu tiên trên thế giới.",
+        "Bạn có nghĩ chuyện này có thể lặp lại? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

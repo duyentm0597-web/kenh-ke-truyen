@@ -617,6 +617,82 @@ def m_lake_valley(img, rng, pal):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
+def plane(d, x, y, w, col):
+    d.polygon([(x - w / 2, y), (x + w / 2, y - w * 0.04), (x + w / 2, y + w * 0.04)], fill=col)  # thân
+    d.polygon([(x - w * 0.05, y), (x + w * 0.12, y - w * 0.45), (x + w * 0.2, y - w * 0.45), (x + w * 0.12, y)], fill=col)
+    d.polygon([(x - w * 0.05, y), (x + w * 0.12, y + w * 0.45), (x + w * 0.2, y + w * 0.45), (x + w * 0.12, y)], fill=col)
+    d.polygon([(x + w * 0.4, y), (x + w * 0.48, y - w * 0.18), (x + w * 0.52, y - w * 0.18), (x + w * 0.5, y)], fill=col)
+
+
+def m_planes(img, rng, pal):
+    img = glow(img, (1700, 1300), 600, (255, 170, 90), 0.4)
+    d = ImageDraw.Draw(img)
+    sea = lerp(pal["ink"], pal["sky_bottom"], 0.35)
+    d.rectangle([0, 1500, S, S], fill=sea)
+    for y in range(1530, S, 45):
+        d.line([(rng.uniform(0, S), y), (rng.uniform(0, S), y)], fill=lerp(pal["accent"], sea, 0.6), width=3)
+    for i, (x, y) in enumerate([(700, 700), (1000, 850), (1300, 650), (1600, 800), (1900, 700)]):
+        plane(d, x, y, 280, pal["ink"])
+    return img
+
+
+def m_smog_city(img, rng, pal):
+    buildings(img, rng, pal, 1900, hmin=400, hmax=1000)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1900, S, S], fill=pal["ink"])
+    for x in (500, 1300, 2000):
+        d.line([(x, 1900), (x, 1400)], fill=pal["ink"], width=18)
+        d.ellipse([x - 35, 1360, x + 35, 1430], fill=(255, 220, 140))
+    smog = Image.new("RGB", img.size, (0, 0, 0))
+    sd = ImageDraw.Draw(smog)
+    for _ in range(60):
+        x, y = rng.uniform(0, S), rng.uniform(300, S)
+        sd.ellipse([x - 500, y - 150, x + 500, y + 150], fill=(120, 110, 70))
+    smog = smog.filter(ImageFilter.GaussianBlur(80))
+    a = np.asarray(img).astype(np.float32) * 0.55 + np.asarray(smog).astype(np.float32) * 0.9
+    img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    for x in (500, 1300, 2000):
+        img = glow(img, (x, 1395), 140, (255, 200, 120), 0.4)
+    return img
+
+
+def m_ship_ice(img, rng, pal):
+    stars(img, rng, 120, 1000)
+    d = ImageDraw.Draw(img)
+    ice = lerp(pal["accent"], (230, 235, 245), 0.4)
+    d.rectangle([0, 1600, S, S], fill=ice)
+    for k in range(25):  # tảng băng
+        x, y = rng.uniform(0, S), rng.uniform(1620, S)
+        w = rng.uniform(100, 300)
+        d.polygon([(x - w, y), (x, y - w * 0.4), (x + w, y)], fill=lerp(ice, (255, 255, 255), 0.3))
+    col = pal["ink"]
+    d.polygon([(700, 1500), (1800, 1500), (1680, 1680), (800, 1680)], fill=col)
+    d.rectangle([1050, 1250, 1450, 1500], fill=col)  # cabin tàu hơi nước
+    d.rectangle([1200, 950, 1280, 1250], fill=col)  # ống khói
+    for x in (850, 1650):
+        d.line([(x, 1500), (x, 900)], fill=col, width=14)
+    return img
+
+
+def m_radium_room(img, rng, pal):
+    d = ImageDraw.Draw(img)
+    col = pal["ink"]
+    d.rectangle([0, 0, S, S], fill=lerp(col, (20, 30, 25), 0.5))
+    d.rectangle([300, 1400, 2100, 1480], fill=(50, 40, 30))  # bàn dài
+    for x in (400, 2000):
+        d.rectangle([x, 1480, x + 50, 2100], fill=(40, 30, 20))
+    for i in range(4):  # các cô gái ngồi vẽ
+        x = 550 + i * 420
+        d.ellipse([x - 70, 1050, x + 70, 1190], fill=col)
+        d.polygon([(x - 140, 1400), (x - 90, 1190), (x + 90, 1190), (x + 140, 1400)], fill=col)
+    for _ in range(40):  # mặt đồng hồ phát sáng
+        x, y = rng.uniform(380, 2050), rng.uniform(1360, 1395)
+        img = glow(img, (x, y), 30, (120, 255, 140), 0.5) if _ % 4 == 0 else img
+        d = ImageDraw.Draw(img)
+        d.ellipse([x - 16, y - 8, x + 16, y + 8], fill=(150, 255, 170))
+    return glow(img, (1200, 1380), 600, (80, 255, 120), 0.3)
+
+
 MOTIFS = {k[2:]: v for k, v in globals().items() if k.startswith("m_")}
 
 

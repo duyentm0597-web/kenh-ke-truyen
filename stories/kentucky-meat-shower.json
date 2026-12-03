@@ -1,0 +1,46 @@
+{
+  "id": "kentucky-meat-shower",
+  "title": "Cơn mưa thịt ở Kentucky",
+  "subtitle": "Kentucky, Mỹ, năm 1876",
+  "genre": "mystery",
+  "palette": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Kentucky meat shower",
+      "url": "https://en.wikipedia.org/wiki/Kentucky_meat_shower"
+    },
+    {
+      "name": "Smithsonian Magazine: The Kentucky Meat Shower",
+      "url": "https://www.smithsonianmag.com/smart-news/the-kentucky-meat-shower-and-other-strange-falls-from-the-sky-180955212/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Ngày ba tháng Ba năm 1876, ở một trang trại tại bang Kentucky, nước Mỹ, bầu trời quang đãng không một gợn mây.",
+        "Bỗng nhiên, những mảnh thịt đỏ bắt đầu rơi xuống."
+      ]
+    },
+    {
+      "motif": "snow_summer",
+      "lines": [
+        "Theo báo chí thời đó, cơn mưa thịt kéo dài vài phút, phủ kín một khoảng đất dài gần trăm mét.",
+        "Có mảnh to bằng bàn tay. Hai người đàn ông còn dám nếm thử, và nói nó có vị như thịt cừu hoặc thịt nai."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Các nhà khoa học thu thập mẫu để phân tích. Một số mẫu được xác định là mô phổi và thịt của động vật."
+      ]
+    },
+    {
+      "motif": "planes",
+      "lines": [
+        "Giả thuyết được nhiều người tin nhất: một đàn kền kền ăn quá no, đã nôn ra khi bay qua trang trại.",
+        "Bạn có tin lời giải thích này không? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

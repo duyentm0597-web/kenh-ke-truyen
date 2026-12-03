@@ -1,0 +1,43 @@
+{
+  "id": "baychimo",
+  "title": "Con tàu ma Baychimo",
+  "subtitle": "Alaska, năm 1931",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: SS Baychimo",
+      "url": "https://en.wikipedia.org/wiki/SS_Baychimo"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "ship_ice",
+      "lines": [
+        "Năm 1931, tàu hàng Baychimo bị mắc kẹt trong băng, ngoài khơi bờ biển Alaska.",
+        "Thủy thủ đoàn rời tàu, dựng một túp lều trên bờ để chờ băng tan."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Một đêm cuối tháng Mười Một, bão tuyết dữ dội ập tới.",
+        "Sáng hôm sau, con tàu đã biến mất. Mọi người nghĩ nó đã chìm."
+      ]
+    },
+    {
+      "motif": "ship_ice",
+      "lines": [
+        "Nhưng vài ngày sau, một người thợ săn báo thấy Baychimo đang trôi, cách đó khoảng bảy mươi cây số.",
+        "Trong nhiều năm tiếp theo, người ta liên tục nhìn thấy con tàu trôi một mình giữa biển băng, không người lái."
+      ]
+    },
+    {
+      "motif": "ship",
+      "lines": [
+        "Lần cuối cùng có người báo thấy nó là năm 1969, gần bốn mươi năm sau khi bị bỏ lại.",
+        "Đến nay, không ai biết con tàu ma ấy đang ở đâu. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

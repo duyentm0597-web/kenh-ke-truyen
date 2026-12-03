@@ -1,0 +1,46 @@
+{
+  "id": "mount-pelee-1902",
+  "title": "Thành phố bị xóa sổ trong một phút",
+  "subtitle": "Martinique, năm 1902",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: 1902 eruption of Mount Pelée",
+      "url": "https://en.wikipedia.org/wiki/1902_eruption_of_Mount_Pel%C3%A9e"
+    },
+    {
+      "name": "Wikipedia: Ludger Sylbaris",
+      "url": "https://en.wikipedia.org/wiki/Ludger_Sylbaris"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Năm 1902, Saint-Pierre là thành phố sầm uất nhất trên đảo Martinique, vùng biển Caribe.",
+        "Phía sau thành phố là núi lửa Pelée."
+      ]
+    },
+    {
+      "motif": "volcano",
+      "lines": [
+        "Đầu tháng Năm, ngọn núi bắt đầu phun tro, mùi lưu huỳnh bao trùm thành phố.",
+        "Nhưng chính quyền trấn an người dân ở lại, một phần vì sắp có cuộc bầu cử."
+      ]
+    },
+    {
+      "motif": "sky_flash",
+      "lines": [
+        "Sáng ngày tám tháng Năm, một đám mây khí nóng và tro bụi lao xuống sườn núi.",
+        "Chỉ trong khoảng một phút, gần như cả thành phố bị thiêu rụi. Khoảng hai mươi tám nghìn người thiệt mạng."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Một trong số rất ít người sống sót là Ludger Sylbaris, một tù nhân. Bức tường dày của phòng giam đã cứu anh.",
+        "Sau này, anh đi khắp nơi kể lại câu chuyện của mình. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

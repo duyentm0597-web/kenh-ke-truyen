@@ -1,0 +1,48 @@
+{
+  "id": "flight-19",
+  "title": "Phi đội biến mất Flight 19",
+  "subtitle": "Tam giác Bermuda, năm 1945",
+  "genre": "mystery",
+  "palette": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Flight 19",
+      "url": "https://en.wikipedia.org/wiki/Flight_19"
+    },
+    {
+      "name": "U.S. Naval History and Heritage Command: The Loss of Flight 19",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/l/loss-of-flight-19.html"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "planes",
+      "lines": [
+        "Chiều ngày năm tháng Mười Hai năm 1945, năm máy bay ném bom của Hải quân Mỹ cất cánh từ Florida cho một chuyến bay huấn luyện.",
+        "Trên máy bay có mười bốn người."
+      ]
+    },
+    {
+      "motif": "planes",
+      "lines": [
+        "Giữa chuyến bay, chỉ huy Charles Taylor báo qua radio rằng la bàn của ông bị hỏng, và ông không biết mình đang ở đâu.",
+        "Trời tối dần, biển động mạnh, nhiên liệu cạn dần."
+      ]
+    },
+    {
+      "motif": "lighthouse",
+      "lines": [
+        "Liên lạc cuối cùng được ghi nhận vào khoảng bảy giờ tối. Sau đó, chỉ còn im lặng.",
+        "Một thủy phi cơ cứu hộ với mười ba người được gửi đi tìm. Nó cũng không bao giờ trở về."
+      ]
+    },
+    {
+      "motif": "ship",
+      "lines": [
+        "Một con tàu chở dầu báo đã thấy lửa bốc cao trên mặt biển, nơi chiếc thủy phi cơ có thể đã nổ tung.",
+        "Hai mươi bảy người biến mất, không để lại một mảnh xác máy bay nào.",
+        "Từ đó, cái tên Tam giác Bermuda trở nên nổi tiếng. Bạn nghĩ sao? Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

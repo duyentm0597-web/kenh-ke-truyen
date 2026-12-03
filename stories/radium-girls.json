@@ -1,0 +1,45 @@
+{
+  "id": "radium-girls",
+  "title": "Những cô gái Radium",
+  "subtitle": "New Jersey, Mỹ, thập niên 1920",
+  "genre": "history",
+  "sources": [
+    {
+      "name": "Wikipedia: Radium Girls",
+      "url": "https://en.wikipedia.org/wiki/Radium_Girls"
+    },
+    {
+      "name": "Britannica: Radium Girls",
+      "url": "https://www.britannica.com/topic/Radium-Girls"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "radium_room",
+      "lines": [
+        "Những năm 1920 ở nước Mỹ, hàng trăm cô gái trẻ làm công việc sơn số lên mặt đồng hồ bằng loại sơn phát sáng chứa radium.",
+        "Họ được dạy dùng môi để vuốt nhọn đầu cọ cho nét vẽ sắc hơn."
+      ]
+    },
+    {
+      "motif": "radium_room",
+      "lines": [
+        "Người ta nói với họ rằng radium vô hại. Có cô còn sơn lên móng tay, lên răng, để phát sáng trong đêm."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Vài năm sau, họ bắt đầu rụng răng, xương hàm mục ra, xương gãy dễ dàng. Nhiều người chết trong đau đớn.",
+        "Trong khi đó, công ty đã biết rõ radium nguy hiểm."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Năm cô gái đã kiện công ty ra tòa, dù sức khỏe ngày càng yếu.",
+        "Cuộc chiến của họ đã giúp thay đổi luật an toàn lao động ở nước Mỹ. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}
