@@ -1,0 +1,42 @@
+{
+  "id": "axeman-new-orleans",
+  "title": "Gã sát nhân cầm rìu ở New Orleans",
+  "subtitle": "New Orleans, Mỹ, 1918 - 1919",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Axeman of New Orleans",
+      "url": "https://en.wikipedia.org/wiki/Axeman_of_New_Orleans"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Năm 1918, thành phố New Orleans, nước Mỹ, rơi vào hoảng loạn.",
+        "Một kẻ lạ mặt đột nhập vào nhà dân giữa đêm, bằng cách đục thủng tấm ván cửa sau, rồi tấn công người đang ngủ bằng rìu."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Tháng Ba năm 1919, các tờ báo nhận được một bức thư ký tên Gã Cầm Rìu.",
+        "Hắn tự xưng là ác quỷ đến từ địa ngục, và hứa sẽ ra tay vào đêm mười chín tháng Ba."
+      ]
+    },
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Nhưng hắn ra một điều kiện kỳ lạ: nhà nào đang chơi nhạc jazz thì sẽ được tha.",
+        "Đêm đó, khắp thành phố, quán xá chật kín, nhà nhà mở nhạc jazz vang lên đến sáng."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Và đêm hôm ấy, không có ai bị tấn công.",
+        "Gã Cầm Rìu đã giết ít nhất sáu người, rồi biến mất mãi mãi. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

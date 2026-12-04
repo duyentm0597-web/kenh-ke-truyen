@@ -1,0 +1,46 @@
+{
+  "id": "bell-witch",
+  "title": "Hồn ma nhà Bell",
+  "subtitle": "Tennessee, Mỹ, năm 1817",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Bell Witch",
+      "url": "https://en.wikipedia.org/wiki/Bell_Witch"
+    },
+    {
+      "name": "Tennessee Encyclopedia: Bell Witch",
+      "url": "https://tennesseeencyclopedia.net/entries/bell-witch/"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Năm 1817, ở vùng nông thôn bang Tennessee, ông John Bell bắt đầu nghe những tiếng động lạ trong nhà vào ban đêm.",
+        "Tiếng cào vào tường, tiếng gõ cửa, tiếng xích kéo lê trên sàn."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Theo lời kể của gia đình, thứ đó còn giật chăn, kéo tóc, và tát vào mặt cô con gái Betsy.",
+        "Rồi nó bắt đầu nói chuyện, bằng một giọng nói không biết phát ra từ đâu."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Tháng Mười Hai năm 1820, ông John Bell qua đời. Gia đình tìm thấy bên giường một lọ thuốc lạ.",
+        "Giọng nói kia được kể lại là đã tuyên bố: chính nó đã cho ông uống."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Đây là truyền thuyết dân gian, phần lớn được ghi lại nhiều năm sau, nên không thể kiểm chứng.",
+        "Nhưng đến nay, người Tennessee vẫn kể về hồn ma nhà Bell. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

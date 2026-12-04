@@ -1,0 +1,42 @@
+{
+  "id": "borley-rectory",
+  "title": "Ngôi nhà ma ám nhất nước Anh",
+  "subtitle": "Essex, Anh, 1863 - 1939",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Borley Rectory",
+      "url": "https://en.wikipedia.org/wiki/Borley_Rectory"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Năm 1863, một mục sư xây một ngôi nhà gạch đỏ lớn cạnh nhà thờ làng Borley, nước Anh.",
+        "Chẳng bao lâu sau, người trong nhà kể rằng họ thấy bóng một nữ tu lướt qua khu vườn lúc chạng vạng."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Những năm sau đó, người ở trong nhà kể về chuông tự reo, đồ vật bay, tiếng bước chân trong hành lang trống.",
+        "Có lúc, những dòng chữ nguệch ngoạc hiện lên trên tường, như đang cầu xin giúp đỡ."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Nhà nghiên cứu Harry Price đến điều tra, và gọi nơi đây là ngôi nhà ma ám nhất nước Anh.",
+        "Nhưng về sau, nhiều nhà nghiên cứu cho rằng không ít hiện tượng đã bị phóng đại, hoặc do con người dàn dựng."
+      ]
+    },
+    {
+      "motif": "cedar_fire",
+      "lines": [
+        "Năm 1939, một chiếc đèn dầu bị đổ, và ngọn lửa thiêu rụi ngôi nhà.",
+        "Thật hay giả, đến nay vẫn còn tranh cãi. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

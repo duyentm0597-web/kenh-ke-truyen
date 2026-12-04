@@ -1,0 +1,42 @@
+{
+  "id": "villisca-axe-murders",
+  "title": "Thảm án ngôi nhà Villisca",
+  "subtitle": "Iowa, Mỹ, năm 1912",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Villisca axe murders",
+      "url": "https://en.wikipedia.org/wiki/Villisca_axe_murders"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Đêm mùng chín tháng Sáu năm 1912, ở thị trấn nhỏ Villisca, bang Iowa, gia đình Moore đi lễ nhà thờ về rồi đi ngủ.",
+        "Trong nhà có vợ chồng ông Josiah Moore, bốn đứa con, và hai cô bé hàng xóm sang ngủ nhờ."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Sáng hôm sau, ngôi nhà im lặng đến lạ. Hàng xóm mở cửa bước vào, và phát hiện cả tám người đã chết ngay trên giường.",
+        "Hung khí là một chiếc rìu của chính ông Moore, để lại trong nhà."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Những chi tiết khiến người ta rợn gáy: mọi tấm gương trong nhà đều bị phủ vải, rèm cửa kéo kín.",
+        "Kẻ giết người dường như đã ở lại trong căn nhà khá lâu sau khi gây án."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Một mục sư tên Lyn Kelly bị đưa ra tòa hai lần, nhưng cuối cùng được tha bổng.",
+        "Hơn một trăm năm sau, vụ án vẫn chưa có lời giải. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

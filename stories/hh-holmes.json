@@ -1,0 +1,46 @@
+{
+  "id": "hh-holmes",
+  "title": "H. H. Holmes và tòa nhà chết chóc",
+  "subtitle": "Chicago, Mỹ, năm 1893",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: H. H. Holmes",
+      "url": "https://en.wikipedia.org/wiki/H._H._Holmes"
+    },
+    {
+      "name": "Britannica: H.H. Holmes",
+      "url": "https://www.britannica.com/biography/H-H-Holmes"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Năm 1893, thành phố Chicago tổ chức Hội chợ Thế giới, hàng triệu du khách đổ về.",
+        "Gần đó, một dược sĩ lịch thiệp tên H. H. Holmes sở hữu một tòa nhà ba tầng, cho thuê phòng."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Tòa nhà có những lối đi bí mật, những căn phòng không cửa sổ, và cầu thang dẫn vào ngõ cụt.",
+        "Báo chí sau này gọi nó là lâu đài giết người, dù nhiều chi tiết đã bị thêu dệt thêm."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Năm 1894, Holmes bị bắt vì lừa đảo bảo hiểm. Điều tra viên lần ra rằng hắn đã giết người cộng sự, và cả ba đứa con của người này.",
+        "Hắn thú nhận đã giết hai mươi bảy người, nhưng nhiều lời trong đó là bịa đặt."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Tháng Năm năm 1896, Holmes bị treo cổ ở Philadelphia.",
+        "Đến nay, không ai biết chắc hắn đã giết bao nhiêu người. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

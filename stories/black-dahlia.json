@@ -1,0 +1,46 @@
+{
+  "id": "black-dahlia",
+  "title": "Vụ án Thược Dược Đen",
+  "subtitle": "Los Angeles, Mỹ, năm 1947",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Black Dahlia",
+      "url": "https://en.wikipedia.org/wiki/Black_Dahlia"
+    },
+    {
+      "name": "FBI Vault: Elizabeth Short (Black Dahlia)",
+      "url": "https://vault.fbi.gov/Black%20Dahlia%20"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Sáng ngày mười lăm tháng Một năm 1947, một người mẹ dắt con đi ngang một bãi đất trống ở Los Angeles.",
+        "Bà tưởng mình thấy một ma nơ canh bị vứt bỏ. Nhưng đó là thi thể của một cô gái trẻ."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Cô tên là Elizabeth Short, hai mươi hai tuổi, mơ ước trở thành diễn viên.",
+        "Báo chí đặt cho cô biệt danh Thược Dược Đen, vì cô hay mặc đồ đen và cài hoa trên tóc."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Ít ngày sau, kẻ giết người gửi đến một tòa báo một gói đồ: giấy khai sinh và sổ địa chỉ của nạn nhân.",
+        "Cuộc điều tra trở thành một trong những cuộc truy lùng lớn nhất lịch sử thành phố."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Có hơn năm mươi người tự nhận mình là hung thủ, nhưng không ai đúng.",
+        "Đến nay, kẻ giết Elizabeth Short vẫn chưa bao giờ được tìm ra. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}
