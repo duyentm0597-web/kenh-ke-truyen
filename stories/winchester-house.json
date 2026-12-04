@@ -1,0 +1,46 @@
+{
+  "id": "winchester-house",
+  "title": "Ngôi nhà Winchester không bao giờ xây xong",
+  "subtitle": "California, Mỹ, 1886 - 1922",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Winchester Mystery House",
+      "url": "https://en.wikipedia.org/wiki/Winchester_Mystery_House"
+    },
+    {
+      "name": "Wikipedia: Sarah Winchester",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Winchester"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Sarah Winchester là vợ góa của một người thừa kế hãng súng trường Winchester nổi tiếng, với khối tài sản khổng lồ.",
+        "Năm 1886, bà mua một trang trại nhỏ ở San Jose, bang California, và bắt đầu xây thêm."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Việc xây dựng kéo dài gần như liên tục suốt ba mươi sáu năm, cho đến khi bà qua đời năm 1922.",
+        "Ngôi nhà có khoảng một trăm sáu mươi phòng, với cầu thang dẫn lên trần nhà, và cánh cửa mở ra khoảng không."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Truyền thuyết kể rằng bà bị ám ảnh bởi hồn ma những người chết vì súng Winchester.",
+        "Người ta đồn một nhà ngoại cảm bảo bà phải xây mãi không ngừng, để hồn ma không thể tìm được bà."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Nhưng các nhà sử học nói không có bằng chứng nào cho chuyện đó. Có thể bà chỉ đơn giản là thích tự thiết kế nhà.",
+        "Dù sự thật là gì, ngôi nhà vẫn được gọi là ngôi nhà bí ẩn nhất nước Mỹ. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

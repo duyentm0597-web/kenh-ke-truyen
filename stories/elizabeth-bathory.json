@@ -1,0 +1,46 @@
+{
+  "id": "elizabeth-bathory",
+  "title": "Nữ bá tước Báthory",
+  "subtitle": "Hungary, năm 1610",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Elizabeth Báthory",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory"
+    },
+    {
+      "name": "Britannica: Elizabeth Báthory",
+      "url": "https://www.britannica.com/biography/Elizabeth-Bathory"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "tower",
+      "lines": [
+        "Elizabeth Báthory là một nữ bá tước giàu có bậc nhất Vương quốc Hungary, vào cuối thế kỷ mười sáu.",
+        "Nhưng quanh những tòa lâu đài của bà, có những lời đồn đáng sợ: các cô gái trẻ đến làm hầu gái, rồi không bao giờ trở về."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Năm 1610, bà bị bắt. Hàng trăm nhân chứng được thẩm vấn.",
+        "Họ kể về những trận tra tấn tàn bạo các thiếu nữ trong lâu đài."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Các tay sai của bà bị xét xử và hành quyết. Một nhân chứng nói số nạn nhân lên đến sáu trăm năm mươi người, nhưng chưa bao giờ được chứng minh.",
+        "Riêng bà, vì là quý tộc, không bị đưa ra tòa, mà bị giam trong lâu đài Čachtice cho đến chết, năm 1614."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Câu chuyện bà tắm máu thiếu nữ để giữ tuổi trẻ chỉ xuất hiện hơn một trăm năm sau, nhiều khả năng là bịa đặt.",
+        "Một số nhà sử học còn cho rằng bà là nạn nhân của âm mưu chính trị. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

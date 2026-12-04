@@ -1,0 +1,42 @@
+{
+  "id": "gef-mongoose",
+  "title": "Con cầy biết nói Gef",
+  "subtitle": "Đảo Man, năm 1931",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Gef",
+      "url": "https://en.wikipedia.org/wiki/Gef"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Năm 1931, trên một trang trại hẻo lánh ở đảo Man, giữa nước Anh và Ireland, gia đình Irving bắt đầu nghe tiếng động lạ sau các tấm ván tường.",
+        "Ban đầu là tiếng cào, tiếng rít như thú vật. Rồi tiếng đó bắt đầu nói được tiếng người."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Giọng nói tự xưng là Gef, một con cầy măng sinh ở Ấn Độ năm 1852.",
+        "Nó hát, chửi thề, kể chuyện hàng xóm, và chơi đùa với cô con gái mười ba tuổi Voirrey."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Câu chuyện lên báo khắp nước Anh. Nhà nghiên cứu Harry Price cũng tìm đến điều tra.",
+        "Nhưng gần như không người ngoài nào thật sự nhìn thấy Gef, và nhiều người nghi Voirrey là người tạo ra giọng nói."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Sau khi gia đình Irving bán trang trại, Gef không bao giờ xuất hiện nữa.",
+        "Đến cuối đời, Voirrey vẫn nói đó không phải trò đùa của mình. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

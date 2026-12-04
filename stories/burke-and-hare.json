@@ -1,0 +1,46 @@
+{
+  "id": "burke-and-hare",
+  "title": "Burke và Hare, những kẻ bán xác",
+  "subtitle": "Edinburgh, Scotland, năm 1828",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Burke and Hare murders",
+      "url": "https://en.wikipedia.org/wiki/Burke_and_Hare_murders"
+    },
+    {
+      "name": "Britannica: Burke and Hare",
+      "url": "https://www.britannica.com/biography/William-Burke-and-William-Hare"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Đầu thế kỷ mười chín, Edinburgh là trung tâm y khoa của châu Âu. Các trường y luôn thiếu xác người để giảng dạy.",
+        "Ai mang xác đến, sẽ được trả tiền, và không ai hỏi nhiều."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Năm 1828, hai người đàn ông tên William Burke và William Hare phát hiện ra một cách kiếm tiền khủng khiếp.",
+        "Họ dụ những người nghèo, người lỡ đường về nhà trọ, chuốc rượu, rồi bóp nghẹt họ, để không để lại dấu vết."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Trong khoảng mười tháng, họ đã giết mười sáu người, và bán từng thi thể cho bác sĩ giải phẫu Robert Knox.",
+        "Khi bị bắt, Hare làm chứng chống lại bạn mình để được tha."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Tháng Một năm 1829, Burke bị treo cổ trước hàng chục nghìn người. Thi thể hắn bị đem giải phẫu công khai.",
+        "Đến nay, bộ xương của Burke vẫn còn trưng bày tại Đại học Edinburgh. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

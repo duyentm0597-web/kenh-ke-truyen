@@ -1,0 +1,42 @@
+{
+  "id": "mary-ann-cotton",
+  "title": "Mary Ann Cotton, người đàn bà đầu độc",
+  "subtitle": "Anh, năm 1873",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Mary Ann Cotton",
+      "url": "https://en.wikipedia.org/wiki/Mary_Ann_Cotton"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "cabin",
+      "lines": [
+        "Ở miền bắc nước Anh thế kỷ mười chín, có một người phụ nữ tên Mary Ann Cotton. Đi đến đâu, cái chết theo bà đến đó.",
+        "Ba trong bốn người chồng của bà qua đời, cùng nhiều đứa con và con riêng."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Thời đó, trẻ em chết vì bệnh dạ dày rất thường gặp, nên không ai nghi ngờ.",
+        "Mỗi lần có người chết, bà lại nhận được tiền bảo hiểm."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Năm 1872, cậu con riêng bảy tuổi của bà đột ngột qua đời. Một bác sĩ giữ lại mẫu nội tạng, và tìm thấy thạch tín.",
+        "Người ta khai quật các thi thể khác, và cũng tìm thấy chất độc."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Tháng Ba năm 1873, Mary Ann Cotton bị treo cổ. Bà có thể đã đầu độc đến hai mươi mốt người.",
+        "Trẻ em nước Anh sau đó còn hát một bài vè về bà. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

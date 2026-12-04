@@ -1,0 +1,42 @@
+{
+  "id": "green-children-woolpit",
+  "title": "Hai đứa trẻ da xanh ở Woolpit",
+  "subtitle": "Suffolk, Anh, thế kỷ 12",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Green children of Woolpit",
+      "url": "https://en.wikipedia.org/wiki/Green_children_of_Woolpit"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "carved_tree",
+      "lines": [
+        "Vào thế kỷ mười hai, ở làng Woolpit, nước Anh, dân làng tìm thấy hai đứa trẻ đứng cạnh những cái hố bẫy sói.",
+        "Một bé trai và một bé gái, mặc quần áo lạ, nói thứ tiếng không ai hiểu. Và da của chúng có màu xanh lá."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Nhiều ngày liền, hai đứa trẻ không chịu ăn gì, cho đến khi được đưa cho đậu tươi.",
+        "Bé trai yếu dần rồi qua đời. Bé gái sống sót, và làn da xanh dần nhạt đi."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Khi đã học được tiếng Anh, cô bé kể mình đến từ một vùng đất không có mặt trời, lúc nào cũng mờ tối như hoàng hôn.",
+        "Câu chuyện được hai nhà chép sử thời Trung cổ ghi lại."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Ngày nay, có người cho rằng màu da xanh là do thiếu ăn lâu ngày, và hai đứa trẻ có thể là con của người nhập cư bị lạc.",
+        "Nhưng đến nay, không ai biết chắc chúng đến từ đâu. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}
