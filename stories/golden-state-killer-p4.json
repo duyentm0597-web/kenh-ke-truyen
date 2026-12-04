@@ -1,0 +1,46 @@
+{
+  "id": "golden-state-killer-p4",
+  "title": "Kẻ sát nhân Golden State - Phần 4",
+  "subtitle": "Lời giải từ cây phả hệ | California, năm 2018",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Joseph James DeAngelo (Golden State Killer)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_James_DeAngelo"
+    },
+    {
+      "name": "FBI: Golden State Killer",
+      "url": "https://www.fbi.gov/news/stories/the-golden-state-killer"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Năm 2018, các điều tra viên tải hồ sơ ADN của hung thủ lên một trang web tìm họ hàng, nơi mọi người gửi ADN để tìm người thân.",
+        "Hung thủ không có ở đó. Nhưng vài người họ hàng xa của hắn thì có."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Từ những người họ hàng ấy, nhóm điều tra dựng lại cây phả hệ với hàng nghìn cái tên, ngược về tận đầu thế kỷ trước.",
+        "Từng nhánh, từng nhánh được loại trừ, cho đến khi chỉ còn một người đàn ông bảy mươi hai tuổi."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Tên ông ta là Joseph James DeAngelo, sống lặng lẽ ở ngoại ô Sacramento. Và trong những năm gây án đầu tiên, ông ta là một cảnh sát.",
+        "Điều tra viên bí mật lấy ADN từ tay nắm cửa xe của ông ta. Kết quả trùng khớp."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Ngày hai mươi bốn tháng Tư năm 2018, DeAngelo bị bắt. Năm 2020, ông ta nhận tội mười ba vụ giết người, và lĩnh án chung thân không được ân xá.",
+        "Hơn bốn mươi năm sau, các nạn nhân cuối cùng đã biết tên kẻ đã ám ảnh họ. Theo dõi Bí Ẩn Có Thật để xem thêm các vụ án có thật nhé."
+      ]
+    }
+  ]
+}

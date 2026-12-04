@@ -1,0 +1,46 @@
+{
+  "id": "golden-state-killer-p3",
+  "title": "Kẻ sát nhân Golden State - Phần 3",
+  "subtitle": "Người phụ nữ đặt tên cho hắn | California, 2001 - 2016",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Joseph James DeAngelo (Golden State Killer)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_James_DeAngelo"
+    },
+    {
+      "name": "FBI: Golden State Killer",
+      "url": "https://www.fbi.gov/news/stories/the-golden-state-killer"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Giờ cảnh sát biết đây là một kẻ đã gây ra hơn năm mươi vụ tấn công và ít nhất mười vụ giết người. Nhưng họ vẫn không biết hắn là ai.",
+        "ADN của hắn không trùng với bất kỳ ai trong hồ sơ tội phạm."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Có những nạn nhân sống sót kể rằng, nhiều năm sau, họ vẫn nhận được những cuộc gọi lạ. Đầu dây bên kia chỉ có tiếng thở.",
+        "Hắn vẫn đâu đó ngoài kia, và vẫn nhớ họ."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Một nhà văn tên Michelle McNamara bị ám ảnh bởi vụ án. Bà dành nhiều năm đọc hàng nghìn trang hồ sơ, và đặt cho hắn cái tên: Kẻ sát nhân Golden State.",
+        "Năm 2016, bà qua đời trong giấc ngủ, khi cuốn sách về hắn còn chưa viết xong."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Cùng năm đó, FBI treo thưởng năm mươi nghìn đô la, kêu gọi bất kỳ ai có manh mối.",
+        "Và các điều tra viên quyết định thử một phương pháp chưa ai từng dùng. Theo dõi kênh để xem Phần 4 nhé."
+      ]
+    }
+  ]
+}
