@@ -1,0 +1,46 @@
+{
+  "id": "kaspar-hauser",
+  "title": "Cậu bé bí ẩn Kaspar Hauser",
+  "subtitle": "Nuremberg, Đức, năm 1828",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Kaspar Hauser",
+      "url": "https://en.wikipedia.org/wiki/Kaspar_Hauser"
+    },
+    {
+      "name": "Britannica: Kaspar Hauser",
+      "url": "https://www.britannica.com/biography/Kaspar-Hauser"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Ngày hai mươi sáu tháng Năm năm 1828, một cậu thiếu niên chừng mười sáu tuổi xuất hiện trên đường phố Nuremberg, nước Đức.",
+        "Cậu cầm theo một lá thư, gần như không biết nói, chỉ viết được cái tên: Kaspar Hauser."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Về sau, Kaspar kể rằng cả tuổi thơ cậu bị nhốt trong một căn phòng tối, chỉ có bánh mì và nước.",
+        "Cậu chưa từng thấy mặt người đã nuôi nhốt mình."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Kaspar trở thành hiện tượng khắp châu Âu. Có tin đồn cậu là hoàng tử bị đánh tráo của một dòng họ quý tộc.",
+        "Tháng Mười Hai năm 1833, cậu bị đâm trong một công viên, và qua đời ba ngày sau."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Kaspar nói một người lạ đã đâm cậu, nhưng không ai tìm ra hung thủ. Có người nghi cậu tự gây ra vết thương.",
+        "Các phân tích ADN gần đây cho thấy cậu không phải hoàng tử, nhưng cậu là ai thì vẫn là bí ẩn. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cleveland-torso",
+  "title": "Kẻ sát nhân Kingsbury Run",
+  "subtitle": "Cleveland, Mỹ, 1935 - 1938",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Cleveland Torso Murders",
+      "url": "https://en.wikipedia.org/wiki/Cleveland_Torso_Murders"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Giữa những năm 1930, ở thành phố Cleveland, nước Mỹ, người ta liên tục phát hiện thi thể trong một khu đất hoang tên Kingsbury Run.",
+        "Nơi đó là chỗ trú ngụ của những người vô gia cư, nghèo khổ sau cuộc Đại Suy thoái."
+      ]
+    },
+    {
+      "motif": "ravine",
+      "lines": [
+        "Trong ba năm, cảnh sát xác nhận ít nhất mười hai nạn nhân. Phần lớn chưa bao giờ được biết tên.",
+        "Hung thủ dường như rất giỏi giải phẫu, và luôn ra tay ở những nơi không ai để ý."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Người chỉ đạo cuộc điều tra là Eliot Ness, vị cảnh sát lừng danh từng hạ gục ông trùm Al Capone.",
+        "Ông cho lục soát và đốt cả khu lều trại, nhưng vẫn không bắt được hung thủ."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Sau năm 1938, các vụ án đột ngột dừng lại.",
+        "Kẻ sát nhân Kingsbury Run chưa bao giờ bị tìm ra. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

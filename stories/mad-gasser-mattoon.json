@@ -1,0 +1,42 @@
+{
+  "id": "mad-gasser-mattoon",
+  "title": "Kẻ phun khí bí ẩn ở Mattoon",
+  "subtitle": "Illinois, Mỹ, năm 1944",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Mad Gasser of Mattoon",
+      "url": "https://en.wikipedia.org/wiki/Mad_Gasser_of_Mattoon"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Tháng Chín năm 1944, ở thị trấn nhỏ Mattoon, bang Illinois, một người phụ nữ báo cảnh sát rằng có kẻ phun khí lạ vào phòng ngủ qua cửa sổ.",
+        "Cô ngửi thấy một mùi ngọt, rồi hai chân tê liệt, không cử động được."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Báo địa phương đăng tin, và chỉ ít ngày sau, hàng chục gia đình khác cũng báo cáo điều tương tự.",
+        "Người ta kể về mùi lạ, buồn nôn, chóng mặt, và một bóng đen mặc đồ tối lảng vảng ngoài cửa sổ."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Người dân thức trắng canh gác, có người cầm súng đi tuần quanh nhà.",
+        "Nhưng cảnh sát không tìm thấy kẻ nào, cũng không tìm thấy dấu vết chất khí nào."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Cuối cùng, cảnh sát kết luận phần lớn là do hoảng loạn tập thể, khi nỗi sợ lây từ người này sang người khác.",
+        "Nhưng một số người dân Mattoon vẫn tin rằng kẻ phun khí là có thật. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

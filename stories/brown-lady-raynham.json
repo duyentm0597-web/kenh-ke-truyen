@@ -1,0 +1,42 @@
+{
+  "id": "brown-lady-raynham",
+  "title": "Bóng ma Quý bà áo nâu",
+  "subtitle": "Norfolk, Anh, năm 1936",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Brown Lady of Raynham Hall",
+      "url": "https://en.wikipedia.org/wiki/Brown_Lady_of_Raynham_Hall"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Ở vùng Norfolk, nước Anh, có một dinh thự cổ tên Raynham Hall.",
+        "Hơn hai trăm năm qua, người ta đồn rằng ở đó có bóng ma một phụ nữ mặc váy nâu, đi lại trên cầu thang lớn."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Truyền thuyết cho rằng đó là hồn ma của Quý bà Dorothy Walpole, người từng sống và qua đời trong dinh thự này năm 1726.",
+        "Nhiều vị khách kể đã thấy bà, với gương mặt sáng mờ và hốc mắt trống rỗng."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Tháng Chín năm 1936, hai nhiếp ảnh gia đến chụp ảnh nội thất cho một tạp chí.",
+        "Một người hét lên rằng thấy một bóng trắng đang đi xuống cầu thang. Họ bấm máy ngay lập tức."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Tấm ảnh hiện lên một bóng người mờ ảo trên cầu thang, và trở thành một trong những bức ảnh ma nổi tiếng nhất thế giới.",
+        "Người hoài nghi cho rằng đó là ảnh chồng hình. Thật hay giả, đến nay vẫn còn tranh cãi. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

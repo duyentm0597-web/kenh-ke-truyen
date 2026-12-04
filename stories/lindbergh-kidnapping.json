@@ -1,0 +1,46 @@
+{
+  "id": "lindbergh-kidnapping",
+  "title": "Vụ bắt cóc con trai Lindbergh",
+  "subtitle": "New Jersey, Mỹ, năm 1932",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Lindbergh kidnapping",
+      "url": "https://en.wikipedia.org/wiki/Lindbergh_kidnapping"
+    },
+    {
+      "name": "FBI: Lindbergh Kidnapping",
+      "url": "https://www.fbi.gov/history/famous-cases/lindbergh-kidnapping"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Charles Lindbergh là phi công nổi tiếng nhất thế giới, người đầu tiên bay một mình không nghỉ qua Đại Tây Dương.",
+        "Tối ngày mùng một tháng Ba năm 1932, cậu con trai hai mươi tháng tuổi của ông biến mất khỏi phòng ngủ."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Dưới cửa sổ có một chiếc thang gỗ tự chế bị gãy. Trên bậu cửa là một lá thư đòi năm mươi nghìn đô la tiền chuộc.",
+        "Gia đình đã trả tiền, qua một người trung gian, trong một nghĩa trang lúc nửa đêm."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Nhưng đứa bé không bao giờ trở về. Tháng Năm năm đó, thi thể cậu bé được tìm thấy trong rừng, cách nhà chỉ vài cây số.",
+        "Hai năm sau, một người thợ mộc tên Bruno Hauptmann bị bắt khi tiêu tờ tiền nằm trong số tiền chuộc."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Hauptmann bị kết án và xử tử năm 1936, nhưng ông kêu oan đến phút cuối.",
+        "Đến nay, nhiều người vẫn hoài nghi về bản án ấy. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

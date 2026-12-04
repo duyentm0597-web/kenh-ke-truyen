@@ -1,0 +1,42 @@
+{
+  "id": "bridget-cleary",
+  "title": "Người vợ bị cho là tiên đội lốt",
+  "subtitle": "Tipperary, Ireland, năm 1895",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Death of Bridget Cleary",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Bridget_Cleary"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "cabin",
+      "lines": [
+        "Tháng Ba năm 1895, ở một làng quê Ireland, Bridget Cleary, hai mươi sáu tuổi, bị ốm nặng.",
+        "Chồng cô, Michael Cleary, bắt đầu tin một điều đáng sợ: người nằm trên giường không phải vợ anh."
+      ]
+    },
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Theo tín ngưỡng dân gian thời đó, tiên có thể bắt cóc người, rồi để lại một kẻ giả mạo trông giống hệt.",
+        "Michael và họ hàng ép Bridget uống thảo dược và tra hỏi cô suốt nhiều ngày."
+      ]
+    },
+    {
+      "motif": "cedar_fire",
+      "lines": [
+        "Một đêm, Michael đã thiêu chết vợ mình, vì tin rằng đó không phải là cô.",
+        "Anh nói người vợ thật sẽ cưỡi ngựa trắng trở về từ đồi tiên, và anh đã đi chờ cô ở đó."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Michael Cleary bị kết tội ngộ sát và lĩnh mười lăm năm tù.",
+        "Đến nay, trẻ em Ireland vẫn còn nhớ một câu vè về Bridget Cleary. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}
