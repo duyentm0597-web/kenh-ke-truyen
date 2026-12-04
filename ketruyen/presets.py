@@ -13,7 +13,12 @@ CHANNEL = {
 
 # Một giọng duy nhất cho cả kênh: nam, trầm ấm, đọc chậm rõ ràng
 # Đọc cả câu trong 1 lần để ngữ điệu liền mạch; giọng tự ngắt ở dấu phẩy/chấm.
-VOICE_EDGE = {"voice": "vi-VN-NamMinhNeural", "rate": "+6%", "pitch": "-6Hz"}
+VOICE_EDGE = {"voice": "vi-VN-NamMinhNeural", "rate": "+4%", "pitch": "-4Hz"}
+
+# Giọng kể chuyện rõ ràng: không vang, ấm nhẹ ở âm trầm, rõ chữ ở dải 2-4kHz, âm lượng đều
+VOICE_CLEAN_FX = ("highpass=f=80,equalizer=f=180:t=q:w=1:g=2,equalizer=f=350:t=q:w=1.2:g=-2,"
+                  "equalizer=f=3000:t=q:w=1.5:g=3,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,"
+                  "loudnorm=I=-16:TP=-1.5:LRA=7")
 
 PRESETS = {
     "history": {
@@ -27,7 +32,7 @@ PRESETS = {
         "pause_after_line": 0.18,
         "pause_after_scene": 0.35,
         "music": "pad_warm",
-        "music_db": -24,
+        "music_db": -28,
         "palette": {"sky_top": (48, 38, 30), "sky_bottom": (150, 110, 70), "ink": (25, 18, 14),
                     "accent": (214, 160, 80), "text": (255, 244, 225), "particles": "dust"},
     },
@@ -40,7 +45,7 @@ PRESETS = {
         "pause_after_line": 0.18,
         "pause_after_scene": 0.35,
         "music": "drone_dark",
-        "music_db": -22,
+        "music_db": -28,
         "palette": {"sky_top": (6, 10, 20), "sky_bottom": (40, 55, 80), "ink": (3, 5, 10),
                     "accent": (170, 200, 235), "text": (235, 240, 255), "particles": "snow"},
     },
@@ -53,7 +58,7 @@ PRESETS = {
         "pause_after_line": 0.18,
         "pause_after_scene": 0.35,
         "music": "drone_dark",
-        "music_db": -24,
+        "music_db": -28,
         "palette": {"sky_top": (20, 12, 30), "sky_bottom": (80, 50, 100), "ink": (10, 5, 15),
                     "accent": (200, 160, 230), "text": (245, 235, 255), "particles": "dust"},
     },

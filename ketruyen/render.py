@@ -75,10 +75,9 @@ def build_audio_whole(story, preset, work):
     raw, words = edge_whole([t for _, t in flat], preset, work / "story_raw.mp3")
     wav = work / "story.wav"
     # tách đều: tính lại thời lượng sau hiệu ứng (hiệu ứng không đổi tốc độ)
-    filters = [preset["fx"]] if preset.get("fx") else []
-    filters.append("highpass=f=70")
+    from .presets import VOICE_CLEAN_FX
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", str(SR),
-                    "-af", ",".join(filters), str(wav)], check=True)
+                    "-af", VOICE_CLEAN_FX, str(wav)], check=True)
     speech = read_wav(wav)
     # gán từng từ vào từng câu theo thứ tự
     tok_counts = [len(re.findall(r"\w+", normalize(t))) for _, t in flat]
