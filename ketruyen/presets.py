@@ -7,7 +7,7 @@ CHANNEL = {
     "links": {
         "TikTok": "https://www.tiktok.com/@biancothat.official",
         "YouTube": "https://www.youtube.com/@BiAnCoThat.Official",
-        "Facebook": "https://www.facebook.com/profile.php?id=61597139579114",
+        "Facebook": "https://www.facebook.com/profile.php?id=100091239112785",
     },
 }
 
