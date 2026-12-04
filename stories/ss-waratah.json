@@ -1,0 +1,42 @@
+{
+  "id": "ss-waratah",
+  "title": "Con tàu Waratah mất tích",
+  "subtitle": "Nam Phi, năm 1909",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: SS Waratah",
+      "url": "https://en.wikipedia.org/wiki/SS_Waratah"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Tháng Bảy năm 1909, tàu khách Waratah, một con tàu mới và hiện đại, rời cảng Durban, Nam Phi, để đi Cape Town.",
+        "Trên tàu có hai trăm mười một người."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Có một hành khách đã quyết định rời tàu ở Durban. Ông Claude Sawyer kể rằng ông thấy con tàu chòng chành bất thường.",
+        "Ông còn nói đã mơ thấy một hiệp sĩ cầm thanh kiếm đẫm máu, gọi tên con tàu."
+      ]
+    },
+    {
+      "motif": "ship",
+      "lines": [
+        "Waratah không bao giờ đến được Cape Town. Không có tín hiệu cầu cứu, không một mảnh vỡ, không một người sống sót.",
+        "Các tàu tìm kiếm lùng sục vùng biển suốt nhiều tháng, nhưng không thấy gì."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Hơn một trăm năm qua, nhiều đoàn thám hiểm đã đi tìm xác con tàu, nhưng đều thất bại.",
+        "Waratah vẫn nằm đâu đó dưới đáy biển, cùng hai trăm mười một con người. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

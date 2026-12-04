@@ -1,0 +1,42 @@
+{
+  "id": "julia-wallace",
+  "title": "Cuộc gọi bí ẩn của ông Qualtrough",
+  "subtitle": "Liverpool, Anh, năm 1931",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: William Herbert Wallace",
+      "url": "https://en.wikipedia.org/wiki/William_Herbert_Wallace"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Tháng Một năm 1931, ở Liverpool, nước Anh, một người đàn ông gọi điện đến câu lạc bộ cờ vua, để lại lời nhắn cho ông William Wallace.",
+        "Người gọi tự xưng là Qualtrough, hẹn ông Wallace tối hôm sau đến một địa chỉ để bàn chuyện bảo hiểm."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Tối hôm sau, ông Wallace đi tìm địa chỉ đó suốt nhiều giờ, hỏi khắp nơi. Nhưng con phố ấy không hề tồn tại.",
+        "Khi ông về nhà, vợ ông, bà Julia, đã bị sát hại trong phòng khách."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Cảnh sát nghi chính ông Wallace đã tự gọi cuộc điện thoại để tạo bằng chứng ngoại phạm. Ông bị kết án tử hình.",
+        "Nhưng tòa phúc thẩm đã hủy bản án, vì không đủ bằng chứng. Đó là lần đầu tiên chuyện này xảy ra trong lịch sử nước Anh."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Ông Wallace qua đời hai năm sau đó, vẫn khẳng định mình vô tội.",
+        "Còn người gọi điện tên Qualtrough là ai, đến nay không ai biết. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

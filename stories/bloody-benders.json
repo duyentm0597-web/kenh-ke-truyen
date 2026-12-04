@@ -1,0 +1,42 @@
+{
+  "id": "bloody-benders",
+  "title": "Quán trọ đẫm máu nhà Bender",
+  "subtitle": "Kansas, Mỹ, 1871 - 1873",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Bloody Benders",
+      "url": "https://en.wikipedia.org/wiki/Bloody_Benders"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "farmhouse",
+      "lines": [
+        "Đầu những năm 1870, trên một con đường mòn ở bang Kansas, nước Mỹ, gia đình Bender mở một quán trọ nhỏ cho khách đi đường.",
+        "Cô con gái Kate tự xưng là người chữa bệnh bằng tâm linh, và nổi tiếng khắp vùng."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Căn nhà được chia đôi bằng một tấm rèm vải. Khách được mời ngồi ăn, lưng quay về phía tấm rèm.",
+        "Nhiều lữ khách đã ghé lại quán trọ ấy, rồi không ai còn thấy họ nữa."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Năm 1873, khi một bác sĩ mất tích và người thân ông lần theo dấu vết đến đây, gia đình Bender đột ngột bỏ trốn.",
+        "Dân làng tìm thấy một căn hầm dưới sàn nhà, và nhiều thi thể chôn trong vườn táo."
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Có khoảng mười một nạn nhân được tìm thấy. Cả gia đình Bender biến mất không để lại dấu vết.",
+        "Họ chưa bao giờ bị bắt. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lord-lucan",
+  "title": "Bá tước Lucan biến mất",
+  "subtitle": "London, Anh, năm 1974",
+  "genre": "horror",
+  "sources": [
+    {
+      "name": "Wikipedia: Lord Lucan",
+      "url": "https://en.wikipedia.org/wiki/John_Bingham,_7th_Earl_of_Lucan"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Tối ngày bảy tháng Mười Một năm 1974, ở khu nhà giàu Belgravia, London, một người phụ nữ chạy vào quán rượu, người đầy máu.",
+        "Bà là phu nhân Lucan. Bà hét lên rằng có kẻ vừa giết bảo mẫu của các con bà."
+      ]
+    },
+    {
+      "motif": "attic",
+      "lines": [
+        "Dưới tầng hầm, cảnh sát tìm thấy thi thể cô bảo mẫu Sandra Rivett, hai mươi chín tuổi.",
+        "Phu nhân Lucan nói người tấn công cả hai là chồng bà, Bá tước Lucan, một quý tộc mê cờ bạc đang ly thân với bà."
+      ]
+    },
+    {
+      "motif": "harbor_city",
+      "lines": [
+        "Nhưng bá tước đã biến mất. Vài ngày sau, chiếc xe ông mượn được tìm thấy ở một thị trấn cảng, có vết máu bên trong.",
+        "Năm 1975, tòa điều tra kết luận Lucan là kẻ giết người."
+      ]
+    },
+    {
+      "motif": "courthouse",
+      "lines": [
+        "Từ đó, người ta đồn thấy ông ở châu Phi, ở Úc, ở khắp nơi, nhưng chưa bao giờ được xác nhận.",
+        "Năm 2016, tòa án Anh chính thức công nhận ông đã chết. Ông đi đâu, đến nay vẫn là bí ẩn. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện có thật mỗi ngày nhé."
+      ]
+    }
+  ]
+}

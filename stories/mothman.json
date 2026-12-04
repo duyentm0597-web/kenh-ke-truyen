@@ -1,0 +1,46 @@
+{
+  "id": "mothman",
+  "title": "Người bướm đêm Point Pleasant",
+  "subtitle": "Tây Virginia, Mỹ, 1966 - 1967",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Mothman",
+      "url": "https://en.wikipedia.org/wiki/Mothman"
+    },
+    {
+      "name": "Wikipedia: Silver Bridge",
+      "url": "https://en.wikipedia.org/wiki/Silver_Bridge"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Đêm mười lăm tháng Mười Một năm 1966, hai cặp vợ chồng lái xe qua một khu nhà máy bỏ hoang gần thị trấn Point Pleasant, nước Mỹ.",
+        "Họ kể đã thấy một sinh vật cao hơn người, có đôi cánh lớn, và hai con mắt đỏ rực trong bóng tối."
+      ]
+    },
+    {
+      "motif": "cabin",
+      "lines": [
+        "Báo địa phương gọi nó là Người bướm đêm. Trong những tháng sau, hàng chục người khác cũng nói đã nhìn thấy nó.",
+        "Các nhà khoa học cho rằng đó có thể chỉ là một con cú lớn."
+      ]
+    },
+    {
+      "motif": "smog_city",
+      "lines": [
+        "Rồi ngày mười lăm tháng Mười Hai năm 1967, cây cầu Silver Bridge nối thị trấn với bờ bên kia bất ngờ sập xuống sông, đúng giờ cao điểm.",
+        "Bốn mươi sáu người thiệt mạng."
+      ]
+    },
+    {
+      "motif": "sky_flash",
+      "lines": [
+        "Điều tra cho thấy cây cầu sập vì một thanh thép bị nứt. Nhưng nhiều người vẫn tin Người bướm đêm đã xuất hiện để báo trước tai họa.",
+        "Từ đó, người ta không còn thấy nó nữa. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}

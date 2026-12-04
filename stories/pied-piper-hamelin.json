@@ -1,0 +1,46 @@
+{
+  "id": "pied-piper-hamelin",
+  "title": "Những đứa trẻ biến mất ở Hamelin",
+  "subtitle": "Hamelin, Đức, năm 1284",
+  "genre": "mystery",
+  "sources": [
+    {
+      "name": "Wikipedia: Pied Piper of Hamelin",
+      "url": "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin"
+    },
+    {
+      "name": "Britannica: Pied Piper of Hamelin",
+      "url": "https://www.britannica.com/topic/Pied-Piper-of-Hamelin"
+    }
+  ],
+  "scenes": [
+    {
+      "motif": "dancers",
+      "lines": [
+        "Bạn có thể đã nghe truyện cổ tích về người thổi sáo dẫn lũ chuột ra khỏi thành phố Hamelin, nước Đức.",
+        "Nhưng ít ai biết, câu chuyện ấy bắt nguồn từ một sự kiện có thật."
+      ]
+    },
+    {
+      "motif": "tower",
+      "lines": [
+        "Ghi chép của thành phố nói rằng ngày hai mươi sáu tháng Sáu năm 1284, một trăm ba mươi đứa trẻ của Hamelin đã ra đi, và không bao giờ trở về.",
+        "Một ô kính màu trong nhà thờ, làm khoảng năm 1300, từng vẽ lại cảnh một người mặc áo sặc sỡ dẫn lũ trẻ đi."
+      ]
+    },
+    {
+      "motif": "carved_tree",
+      "lines": [
+        "Chi tiết lũ chuột chỉ được thêm vào câu chuyện hơn hai trăm năm sau.",
+        "Vậy chuyện gì đã thật sự xảy ra với lũ trẻ?"
+      ]
+    },
+    {
+      "motif": "mountain_night",
+      "lines": [
+        "Có người cho rằng chúng chết vì dịch bệnh. Có giả thuyết nói những người trẻ ấy đã di cư sang phía đông để lập làng mới.",
+        "Nhưng đến nay, không ai biết chắc một trăm ba mươi đứa trẻ ấy đã đi đâu. Theo dõi Bí Ẩn Có Thật để nghe thêm chuyện bí ẩn mỗi ngày nhé."
+      ]
+    }
+  ]
+}
